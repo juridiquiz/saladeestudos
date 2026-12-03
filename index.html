@@ -900,10 +900,152 @@ body.dark #pgReino .rk-arrow{background:#334155}
 @media (max-width:768px){
   #pgReino{height:100%;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:12px 12px 16px}
 }
+
+/* ---- Minhas Missões ---- */
+#pgMissoes{--ink:var(--qs-text);--mu:var(--qs-muted);--ln:var(--qs-border);--sf:var(--qs-surface);--gold:#facc15;--goldsh:#a16207;--soft:rgba(127,127,127,.1);color:var(--ink);font:400 15px/1.45 Roboto,sans-serif;border-radius:15px;container:msn/inline-size}
+#pgMissoes h2,#pgMissoes h3{font-family:Fredoka,sans-serif;margin:0}
+#pgMissoes .ms-card{background:var(--sf);border:1px solid var(--ln);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(15,23,42,.12)}
+#pgMissoes /* topo do mês */
+.ms-hero{position:relative;display:flex;gap:22px;align-items:center;padding:22px 24px;color:#fff;background:linear-gradient(160deg,var(--c1),var(--c2));overflow:hidden}
+#pgMissoes .ms-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.22),transparent 45%);pointer-events:none}
+#pgMissoes .ms-bdg{position:relative;flex:none;width:136px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+#pgMissoes .ms-bdg svg{display:block;width:100%}
+#pgMissoes .ms-ht{position:relative;min-width:0}
+#pgMissoes .ms-kick{font:600 13px Fredoka,sans-serif;letter-spacing:1.4px;text-transform:uppercase;opacity:.9}
+#pgMissoes .ms-hero h2{font-size:32px;line-height:1.05;margin:2px 0 8px;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+#pgMissoes .ms-chips{display:flex;flex-wrap:wrap;gap:6px}
+#pgMissoes .ms-chip{padding:4px 11px;border-radius:999px;background:rgba(0,0,0,.28);font:500 13px Roboto,sans-serif;white-space:nowrap}
+#pgMissoes .ms-chip.ms-ok{background:#16a34a}
+#pgMissoes /* metas */
+.ms-body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:12px}
+#pgMissoes .ms-sec{display:flex;justify-content:space-between;align-items:baseline}
+#pgMissoes .ms-sec h3{font-size:18px}
+#pgMissoes .ms-sec span{color:var(--mu);font-size:13px}
+#pgMissoes .ms-goal{display:flex;gap:14px;align-items:center;padding:14px;border:2px solid var(--ln);border-radius:16px;background:var(--sf)}
+#pgMissoes .ms-goal.ms-done{border-color:#22c55e;background:rgba(34,197,94,.08)}
+#pgMissoes .ms-gi{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:28px;background:color-mix(in srgb,var(--c1) 18%,var(--sf));border:2px solid var(--c1)}
+#pgMissoes .ms-gm{flex:1;min-width:0}
+#pgMissoes .ms-gm b{display:block;font:600 17px Fredoka,sans-serif}
+#pgMissoes .ms-gm small{color:var(--mu)}
+#pgMissoes .ms-bar{position:relative;height:18px;margin:6px 0 4px;border-radius:99px;background:rgba(127,127,127,.22);overflow:hidden}
+#pgMissoes .ms-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--c1),var(--c2));transition:width .6s}
+#pgMissoes .ms-goal.ms-done .ms-bar i{background:linear-gradient(90deg,#22c55e,#16a34a)}
+#pgMissoes .ms-bar em{position:absolute;inset:0;display:grid;place-items:center;font:700 11px Fredoka,sans-serif;font-style:normal;color:#0b1020;mix-blend-mode:normal;text-shadow:0 0 3px #fff}
+#pgMissoes .ms-rw{flex:none;text-align:center;font:700 15px Fredoka,sans-serif;min-width:60px}
+#pgMissoes .ms-rw span{display:block;font-size:22px}
+#pgMissoes .ms-goal.ms-done .ms-rw{color:#16a34a}
+#pgMissoes .ms-chest{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(90deg,rgba(250,204,21,.25),rgba(250,204,21,.08));border:2px dashed var(--goldsh)}
+#pgMissoes .ms-chest .ms-em{flex:none;width:66px;line-height:0}
+#pgMissoes .ms-chest .ms-em svg{width:100%;overflow:visible}
+#pgMissoes .ms-chest.ms-fail{border-color:var(--mu);background:var(--soft)}
+#pgMissoes .ms-chest.ms-fail .ms-em{filter:grayscale(1);opacity:.7}
+#pgMissoes .ms-chest b{font:600 17px Fredoka,sans-serif}
+#pgMissoes .ms-chest small{display:block;color:var(--mu)}
+#pgMissoes .ms-chest.ms-open{border-style:solid;background:linear-gradient(90deg,#fde047,#fef9c3)}
+#pgMissoes /* ano */
+.ms-year{padding:0 18px 22px}
+#pgMissoes .ms-yg{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:10px}
+#pgMissoes .ms-ym{border:0;background:none;padding:6px 2px;text-align:center;cursor:pointer;border-radius:14px;font:600 12px Fredoka,sans-serif;color:var(--ink)}
+#pgMissoes .ms-ym svg{display:block;width:100%;max-width:74px;margin:0 auto 4px}
+#pgMissoes .ms-ym.ms-lock svg{filter:grayscale(1);opacity:.45}
+#pgMissoes .ms-ym.ms-dn:not(.ms-sel) svg{opacity:.8}
+#pgMissoes .ms-ym svg{transition:opacity .2s}
+#pgMissoes .ms-ym.ms-sel{background:var(--soft);outline:2px solid var(--ink)}
+#pgMissoes .ms-ym small{display:block;font:500 11px Roboto,sans-serif;color:var(--mu)}
+#pgMissoes .ms-foot{margin:0 18px 18px;padding:12px 14px;border-radius:12px;background:var(--soft);border:1px solid var(--ln);color:var(--mu);font-size:13px}
+@container msn (max-width:620px){#pgMissoes .ms-hero{flex-direction:column;text-align:center;padding:20px 16px}
+#pgMissoes .ms-chips{justify-content:center}
+#pgMissoes .ms-bdg{width:112px}
+#pgMissoes .ms-hero h2{font-size:26px}
+#pgMissoes .ms-yg{grid-template-columns:repeat(4,1fr)}
+#pgMissoes .ms-goal{gap:10px;padding:12px 10px}
+#pgMissoes .ms-rw{min-width:46px;font-size:13px}
+#pgMissoes .ms-rw span{font-size:20px}
+#pgMissoes .ms-gi{width:44px;height:44px;font-size:22px;border-radius:12px}
+#pgMissoes .ms-gm b{font-size:15px}}
+@media (prefers-reduced-motion:reduce){#pgMissoes *{transition:none!important}}
+@media (max-width:768px){
+  #pgMissoes{height:100%;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:12px 12px 16px}
+}
+
+/* ---- Nossa Loja ---- */
+#pgLoja{--ink:var(--qs-text);--mu:var(--qs-muted);--ln:var(--qs-border);--sf:var(--qs-surface);--gold:#facc15;--goldsh:#a16207;--soft:rgba(127,127,127,.1);color:var(--ink);font:400 15px/1.45 Roboto,sans-serif;border-radius:15px;container:lsn/inline-size}
+#pgLoja h2,#pgLoja h3{font-family:Fredoka,sans-serif;margin:0}
+#pgLoja .ls-card{background:var(--sf);border:1px solid var(--ln);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(15,23,42,.12)}
+#pgLoja /* topo */
+.ls-head{display:flex;align-items:center;gap:12px;padding:18px 20px 16px;background:#dc2626;color:#fff}
+#pgLoja .ls-head h2{font-size:30px;flex:1;line-height:1;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+#pgLoja .ls-head small{display:block;font:500 13px Roboto,sans-serif;color:#fff;opacity:.92;margin-top:2px}
+#pgLoja .ls-awn{height:22px;margin-top:-1px;background-color:transparent;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='24' viewBox='0 0 56 24'%3E%3Cpath d='M0 0V4A28 18 0 0 0 56 4V0Z' fill='%23dc2626'/%3E%3C/svg%3E") repeat-x left top/56px 24px;filter:drop-shadow(0 3px 2px rgba(0,0,0,.15))}
+#pgLoja .ls-bal{display:flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(11,16,32,.85);color:#fff;font:700 17px Fredoka,sans-serif;white-space:nowrap}
+#pgLoja .ls-bal svg{width:24px;height:24px}
+#pgLoja /* seletor */
+.ls-sel{display:flex;align-items:center;gap:10px;padding:8px 18px 6px}
+#pgLoja .ls-arrow{flex:none;width:46px;height:46px;border-radius:50%;border:0;background:#131a2c;color:#fff;font:700 24px Fredoka,sans-serif;cursor:pointer;box-shadow:0 3px 0 #000;padding:0}
+#pgLoja .ls-arrow:active{transform:translateY(3px);box-shadow:none}
+#pgLoja .ls-cat{flex:1;text-align:center;min-width:0}
+#pgLoja .ls-cat b{display:block;font:600 26px Fredoka,sans-serif;line-height:1.1}
+#pgLoja .ls-cat span{font-size:13px;color:var(--mu)}
+#pgLoja .ls-dots{display:flex;justify-content:center;gap:8px;padding:6px 0 14px}
+#pgLoja .ls-dt{width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);background:var(--sf);padding:0;cursor:pointer;transition:.2s}
+#pgLoja .ls-dt.ls-on{background:var(--gold);transform:scale(1.3)}
+#pgLoja /* trilho */
+.ls-view{overflow:hidden}
+#pgLoja .ls-rail{display:flex;transition:transform .35s ease}
+#pgLoja .ls-pane{flex:0 0 100%;min-width:0;padding:14px 18px 22px}
+#pgLoja /* busca */
+.ls-search{position:relative;margin-bottom:12px}
+#pgLoja .ls-search input{width:100%;height:46px;padding:0 14px 0 44px;border:2px solid var(--ln);border-radius:14px;background:var(--sf);color:var(--ink);font:500 15px Roboto,sans-serif}
+#pgLoja .ls-search input:focus{outline:3px solid #2563eb55;border-color:#2563eb}
+#pgLoja .ls-search svg{position:absolute;left:14px;top:13px;width:20px;height:20px;fill:none;stroke:var(--mu);stroke-width:2.4;stroke-linecap:round}
+#pgLoja /* linhas */
+.ls-list{display:flex;flex-direction:column;gap:10px}
+#pgLoja .ls-row{display:flex;align-items:center;gap:14px;padding:12px 14px;border:2px solid var(--ln);border-radius:16px;background:var(--sf)}
+#pgLoja .ls-ico{flex:none;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:var(--soft)}
+#pgLoja .ls-ico svg{width:36px;height:36px}
+#pgLoja .ls-nm{flex:1;min-width:0}
+#pgLoja .ls-nm b{display:block;font:600 17px Fredoka,sans-serif}
+#pgLoja .ls-nm small{color:var(--mu);font-size:13px}
+#pgLoja .ls-price{flex:none;display:flex;align-items:center;gap:6px;height:42px;padding:0 16px;border:0;border-radius:12px;background:var(--gold);color:#0b1020;font:700 17px Fredoka,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--goldsh);white-space:nowrap}
+#pgLoja .ls-price svg{width:22px;height:22px}
+#pgLoja .ls-price:active{transform:translateY(3px);box-shadow:none}
+#pgLoja .ls-price.ls-real{background:#16a34a;color:#fff;box-shadow:0 3px 0 #166534}
+#pgLoja .ls-price[disabled]{background:#cbd5e1;color:#64748b;box-shadow:0 3px 0 #94a3b8;cursor:not-allowed}
+#pgLoja .ls-empty{padding:26px;text-align:center;color:var(--mu)}
+#pgLoja /* cartões (moedas,#pgLoja presentes,#pgLoja recursos) */
+.ls-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#pgLoja .ls-grid.ls-two{grid-template-columns:repeat(2,1fr)}
+#pgLoja .ls-pc{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:16px 12px;border:2px solid var(--ln);border-radius:18px;background:var(--sf);position:relative}
+#pgLoja .ls-pc .ls-big{width:110px;height:96px;display:grid;place-items:center}
+#pgLoja .ls-pc .ls-big svg{width:100%;height:100%}
+#pgLoja .ls-pc b{display:block;font:600 20px Fredoka,sans-serif}
+#pgLoja .ls-pc small{color:var(--mu);min-height:38px;font-size:13px}
+#pgLoja .ls-pc .ls-price{width:100%;justify-content:center;margin-top:4px}
+#pgLoja .ls-tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);padding:3px 12px;border-radius:99px;background:#facc15;color:#0b1020;box-shadow:0 2px 0 #a16207;font:700 12px Fredoka,sans-serif;white-space:nowrap}
+#pgLoja .ls-pc.ls-gold{border-color:#facc15;box-shadow:0 0 0 2px #facc15,0 6px 18px rgba(250,204,21,.35)}
+@container lsn (max-width:620px){#pgLoja .ls-head h2{font-size:24px}
+#pgLoja .ls-head small{display:none}
+#pgLoja .ls-grid,#pgLoja .ls-grid.ls-two{grid-template-columns:1fr}
+#pgLoja .ls-pc{flex-direction:row;text-align:left;gap:12px}
+#pgLoja .ls-pc .ls-big{width:78px;height:70px;flex:none}
+#pgLoja .ls-pc>div{flex:1;min-width:0}
+#pgLoja .ls-pc small{min-height:0}
+#pgLoja .ls-pc .ls-price{width:auto}
+#pgLoja .ls-arrow{width:40px;height:40px}
+#pgLoja .ls-cat b{font-size:22px}
+#pgLoja .ls-row{gap:10px;padding:10px}
+#pgLoja .ls-ico{width:44px;height:44px}
+#pgLoja .ls-ico svg{width:30px;height:30px}
+#pgLoja .ls-nm b{font-size:15px}
+#pgLoja .ls-price{padding:0 12px;font-size:15px}}
+@media (prefers-reduced-motion:reduce){#pgLoja .ls-rail{transition:none}}
+@media (max-width:768px){
+  #pgLoja{height:100%;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:12px 12px 16px}
+}
 body.page-nt .theme-toggle{display:none}
 @media (min-width:769px){
-  #pgPerfil,#pgLiga,#pgReino{margin-top:-70px}
-  .app:not(.sb-collapsed) #pgPerfil,.app:not(.sb-collapsed) #pgLiga,.app:not(.sb-collapsed) #pgReino{margin-left:-10px}
+  #pgPerfil,#pgLiga,#pgReino,#pgMissoes,#pgLoja{margin-top:-70px}
+  .app:not(.sb-collapsed) #pgPerfil,.app:not(.sb-collapsed) #pgLiga,.app:not(.sb-collapsed) #pgReino,.app:not(.sb-collapsed) #pgMissoes,.app:not(.sb-collapsed) #pgLoja{margin-left:-10px}
 }
 @media (max-width:768px){
   #pgPerfil{height:100%;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
@@ -1177,6 +1319,8 @@ body.page-nt .theme-toggle{display:none}
      <div id="viewPage" class="page-view" role="region" aria-label="Página" hidden>
 <div id="pgLiga" hidden></div>
 <div id="pgReino" hidden></div>
+<div id="pgMissoes" hidden></div>
+<div id="pgLoja" hidden></div>
 <div id="pgPerfil" hidden>
 <div class="pf-root">
   <div class="pf-cover">
@@ -1710,6 +1854,169 @@ body.page-nt .theme-toggle{display:none}
     box.scrollTop = 0;
   }
   function rkTabs() { [...rk.tabsEl.children].forEach((b, i) => b.classList.toggle('on', REINO_TABS[i][0] === rk.tab)); }
+
+  // ---- Minhas Missões (uma missão temática por mês) ----
+  (function(){
+const M=[
+ {n:'Janeiro',a:'JAN',nome:'Missão do Ano Novo',e:'🎆',c1:'#6366f1',c2:'#312e81',d:31,g:[['q',1000],['o',15],['d',10]]},
+ {n:'Fevereiro',a:'FEV',nome:'Missão de Carnaval',e:'🎭',c1:'#ec4899',c2:'#7e22ce',d:28,g:[['q',900],['o',12],['c',5]]},
+ {n:'Março',a:'MAR',nome:'Missão Internacional da Mulher',e:'💐',c1:'#f59e0b',c2:'#b45309',d:31,g:[['q',1000],['o',15],['d',10]]},
+ {n:'Abril',a:'ABR',nome:'Missão da Páscoa',e:'🐰',c1:'#a78bfa',c2:'#6d28d9',d:30,g:[['q',1000],['o',15],['c',5]]},
+ {n:'Maio',a:'MAI',nome:'Missão: Orgulho da Mamãe',e:'👑',c1:'#fb7185',c2:'#be123c',d:31,g:[['q',1200],['o',15],['d',15]]},
+ {n:'Junho',a:'JUN',nome:'Missão dos Namorados',e:'💘',c1:'#f43f5e',c2:'#881337',d:30,g:[['q',1000],['o',15],['c',5]]},
+ {n:'Julho',a:'JUL',nome:'Missão das Férias',e:'🏖️',c1:'#06b6d4',c2:'#0e7490',d:31,g:[['q',900],['o',12],['d',10]]},
+ {n:'Agosto',a:'AGO',nome:'Missão: Orgulho do Papai',e:'👔',c1:'#3b82f6',c2:'#1e3a8a',d:31,g:[['q',1200],['o',15],['c',5]]},
+ {n:'Setembro',a:'SET',nome:'Missão da Primavera',e:'🌸',c1:'#84cc16',c2:'#15803d',d:30,g:[['q',1000],['o',15],['d',15]]},
+ {n:'Outubro',a:'OUT',nome:'Missão: Outubro Rosa',e:'🎀',c1:'#f472b6',c2:'#be185d',d:31,g:[['q',1000],['o',15],['c',5]]},
+ {n:'Novembro',a:'NOV',nome:'Missão: Novembro Azul',e:'💙',c1:'#38bdf8',c2:'#1d4ed8',d:30,g:[['q',1200],['o',15],['d',10]]},
+ {n:'Dezembro',a:'DEZ',nome:'Missão Natalina',e:'🎄',c1:'#b91c1c',c2:'#7f1d1d',b1:'#22c55e',b2:'#15803d',d:31,g:[['q',1000],['o',15],['c',5]]}
+];
+const T={q:{i:'✅',t:v=>`Resolva ${v} questões`,u:'questões',por:(v,d)=>`cerca de ${Math.ceil(v/d)} por dia`},
+ o:{i:'🔥',t:v=>`Mantenha a ofensiva por ${v} dias`,u:'dias',por:(v,d)=>`estude em pelo menos ${v} dos ${d} dias`},
+ d:{i:'⚔️',t:v=>`Vença ${v} duelos`,u:'duelos',por:(v,d)=>`cerca de ${Math.ceil(v/(d/7))} por semana`},
+ c:{i:'🎓',t:v=>`Finalize ${v} cursos`,u:'cursos',por:(v,d)=>`cerca de 1 curso a cada ${Math.floor(d/v)} dias`},
+ a:{i:'🎯',t:v=>`Acerte ${v} questões`,u:'acertos',por:(v,d)=>`cerca de ${Math.ceil(v/d)} acertos por dia`}};
+const NOW=new Date().getMonth(), TODAY=new Date().getDate();   // mês e dia reais; o progresso abaixo ainda é de demonstração
+const PARTIAL={2:[1,1,.5],6:[1,.8,1],9:[1,1,.6]};   // meses passados com meta não cumprida (demonstração)
+const CUR=[.23,.2,.2];               // progresso de dezembro (demonstração)
+function frac(mi,k){ if(mi>NOW) return 0; if(mi===NOW) return CUR[k]; if(PARTIAL[mi]) return PARTIAL[mi][k]; return 1; }
+function done(mi){ return mi<NOW && [0,1,2].every(k=>frac(mi,k)>=1); }
+function badge(m,state){ // state: done | cur | lock
+ const id='g'+m.a+state, ring=state==='done'?'#facc15':'#0b1020';
+ return `<svg viewBox="0 0 120 138"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${m.b1||m.c1}"/><stop offset="1" stop-color="${m.b2||m.c2}"/></linearGradient></defs>
+ <path d="M60 6 112 34V92L60 120 8 92V34Z" fill="${ring}"/>
+ <path d="M60 14 104 38V88L60 112 16 88V38Z" fill="url(#${id})"/>
+ <path d="M60 14 104 38V63L16 63V38Z" fill="#fff" opacity=".13"/>
+ <text x="60" y="76" font-size="42" text-anchor="middle">${m.e}</text>
+ <rect x="26" y="104" width="68" height="24" rx="12" fill="#0b1020"/>
+ <text x="60" y="121" font-size="14" font-family="Fredoka,sans-serif" font-weight="700" text-anchor="middle" fill="${state==='done'?'#facc15':'#fff'}">${m.a}</text>
+ ${state==='done'?'<circle cx="98" cy="30" r="13" fill="#22c55e" stroke="#0b1020" stroke-width="3"/><path d="M91 30l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>':''}</svg>`;
+}
+function gift(open){
+ const box='<rect x="14" y="48" width="52" height="34" rx="4" fill="#ef4444" stroke="#0b1020" stroke-width="3"/><rect x="34" y="48" width="12" height="34" fill="#facc15" stroke="#0b1020" stroke-width="3"/>';
+ if(!open) return `<svg viewBox="0 0 80 90">${box}<rect x="10" y="32" width="60" height="18" rx="4" fill="#f87171" stroke="#0b1020" stroke-width="3"/><rect x="34" y="32" width="12" height="18" fill="#facc15" stroke="#0b1020" stroke-width="3"/><path d="M40 32C30 14 14 20 24 30ZM40 32C50 14 66 20 56 30Z" fill="#facc15" stroke="#0b1020" stroke-width="3" stroke-linejoin="round"/></svg>`;
+ return `<svg viewBox="0 0 80 90"><path d="M40 52 L22 6 M40 52 L40 2 M40 52 L58 6" stroke="#fde047" stroke-width="5" stroke-linecap="round" opacity=".75"/><circle cx="12" cy="24" r="3" fill="#facc15"/><circle cx="68" cy="20" r="3.5" fill="#f472b6"/><circle cx="62" cy="40" r="2.5" fill="#38bdf8"/><path d="M40 4l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fff" stroke="#facc15" stroke-width="1.5"/>${box}<g transform="rotate(-24 16 40)"><rect x="4" y="26" width="60" height="16" rx="4" fill="#f87171" stroke="#0b1020" stroke-width="3"/><rect x="28" y="26" width="12" height="16" fill="#facc15" stroke="#0b1020" stroke-width="3"/><path d="M34 26C24 8 8 14 18 24ZM34 26C44 8 60 14 50 24Z" fill="#facc15" stroke="#0b1020" stroke-width="3" stroke-linejoin="round"/></g></svg>`;
+}
+let sel=NOW;
+window.renderMissoes=function(){
+ const box=document.getElementById('pgMissoes');
+ const m=M[sel], past=sel<NOW, cur=sel===NOW, fut=sel>NOW, st=cur?'cur':(done(sel)?'done':'lock');
+ const ndone=[0,1,2].filter(k=>frac(sel,k)>=1).length;
+ const left=m.d-TODAY;
+ const goals=m.g.map((g,k)=>{
+   const [t,v]=g, f=frac(sel,k), val=Math.min(v,Math.round(v*f)), ok=f>=1, tp=T[t];
+   const hint=cur&&!ok?`<small>Ritmo: ${tp.por(v,m.d)}</small>`:(ok?'<small>Meta concluída!</small>':'<small>Não concluída</small>');
+   return `<div class="ms-goal ${ok?'ms-done':''}"><div class="ms-gi">${tp.i}</div><div class="ms-gm"><b>${tp.t(v)}</b><div class="ms-bar"><i style="width:${f*100}%"></i><em>${val} / ${v} ${tp.u}</em></div>${hint}</div><div class="ms-rw"><span>${ok?'✔️':'🪙'}</span>${ok?'Recebido':'+30'}</div></div>`;}).join('');
+ const all=ndone===3;
+ box.innerHTML=`<div class="ms-card">
+ <div class="ms-hero" style="--c1:${m.c1};--c2:${m.c2}"><div class="ms-bdg">${badge(m,st)}</div><div class="ms-ht"><div class="ms-kick">${m.n} · Missão do mês</div><h2>${m.nome}</h2><div class="ms-chips"><span class="ms-chip">${cur?`⏳ ${left} dias restantes`:(fut?'🔒 Em breve':'📅 Encerrada')}</span><span class="ms-chip ${all?'ms-ok':''}">🎯 ${ndone} de 3 metas</span><span class="ms-chip">🏅 Emblema de ${m.n}</span></div></div></div>
+ <div class="ms-body" style="--c1:${m.c1};--c2:${m.c2}"><div class="ms-sec"><h3>Metas de ${m.n}</h3><span>${cur?'Dia '+TODAY+' de '+m.d:m.d+' dias'}</span></div>${goals}
+ <div class="ms-chest ${all?'ms-open':((cur||fut)?'':'ms-fail')}"><div class="ms-em">${gift(all)}</div><div><b>${all?'Presente Recebido!':((cur||fut)?'Cumpra as missões para receber o Presente do Mês':'Que Pena! Você não cumpriu as metas do mês.')}</b>${all?'<small>Missão concluída. Até o mês que vem!</small>':''}</div></div></div>
+ <div class="ms-year"><div class="ms-sec"><h3>Meus emblemas do ano</h3><span>${[...Array(12).keys()].filter(done).length} conquistados</span></div><div class="ms-yg">${M.map((x,i)=>{const s=i===NOW?'cur':(done(i)?'done':'lock');return `<button class="ms-ym ${s==='lock'?'ms-lock':''} ${s==='done'?'ms-dn':''} ${i===sel?'ms-sel':''}" data-i="${i}">${badge(x,s)}${x.a}<small>${i===NOW?'em andamento':(i>NOW?'em breve':(done(i)?'concluída':'incompleta'))}</small></button>`}).join('')}</div></div>
+ <div class="ms-foot">As missões se repetem todos os anos, com o mesmo tema e as mesmas metas. No dia 1º de cada mês o progresso zera e a nova missão começa.</div></div>`;
+ box.querySelectorAll('.ms-ym').forEach(b=>b.onclick=()=>{sel=+b.dataset.i;window.renderMissoes()});
+}
+
+ sel=NOW;
+})();
+
+  // ---- Nossa Loja (cursos, moedas, presentes e recursos) ----
+  const LOJA = {
+    cats: [
+      { id: 'cursos', n: 'Cursos', d: 'Compre cursos com suas moedas reais', items: [
+        ['Classificação das Constituições', 'Direito Constitucional', '#f97316'], ['Tutela Provisória', 'Processo Civil', '#3b82f6'], ['LINDB', 'Direito Civil', '#a855f7'],
+        ['Responsabilidade Administrativa', 'Direito Administrativo', '#22c55e'], ['Princípio da Insignificância', 'Direito Penal', '#ef4444']] },
+      { id: 'moedas', n: 'Moedas', d: 'Pague em reais e receba moedas reais', items: [
+        { n: '1.000 moedas', p: 'R$ 9,90', k: 1, d: 'Para começar' }, { n: '3.000 moedas', p: 'R$ 19,90', k: 3, d: 'Melhor custo-benefício' },
+        { n: '5.000 moedas', p: 'R$ 29,90', k: 5, d: 'Para quem quer ir longe', tag: 'Mais popular', hl: 1 }] },
+      { id: 'presentes', n: 'Presentes', d: 'Surpreenda os amigos do reino', items: [
+        { n: 'Aviãozinho de papel', c: 100, i: 'plane', d: 'Envie um recadinho voador a um amigo.' }, { n: 'Buquê de flores', c: 100, i: 'bouquet', d: 'Um buquê para alegrar o dia de alguém.' }] },
+      { id: 'recursos', n: 'Recursos', d: 'Ajudas para manter sua jornada', items: [
+        { n: 'Proteger Ofensiva', c: 500, i: 'shield', d: 'Salva sua ofensiva se você perder um dia de estudo.' }, { n: 'Day Off', c: 2000, i: 'dayoff', d: 'Um dia de folga combinado antes: a ofensiva continua.' }] }
+    ],
+    svg: {
+      book: c => '<svg viewBox="0 0 40 40"><path d="M6 8h13q3 0 3 3v22q0-3-3-3H6z" fill="' + c + '" stroke="#0b1020" stroke-width="2.5" stroke-linejoin="round"/><path d="M34 8H21q-3 0-3 3v22q0-3 3-3h13z" fill="#fff" stroke="#0b1020" stroke-width="2.5" stroke-linejoin="round"/><path d="M23 14h8M23 19h8" stroke="#0b1020" stroke-width="2" stroke-linecap="round"/></svg>',
+      plane: '<svg viewBox="0 0 100 90"><path d="M8 44 92 8 70 82 48 58Z" fill="#fff" stroke="#0b1020" stroke-width="4" stroke-linejoin="round"/><path d="M92 8 48 58 44 78 56 62Z" fill="#cbd5e1" stroke="#0b1020" stroke-width="4" stroke-linejoin="round"/><path d="M8 44 48 58" stroke="#0b1020" stroke-width="4"/><path d="M4 72q14-4 20 6M20 84q8-2 12 4" stroke="#38bdf8" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="2 8"/></svg>',
+      bouquet: '<svg viewBox="0 0 100 90"><path d="M50 86 30 40h40z" fill="#f9a8d4" stroke="#0b1020" stroke-width="4" stroke-linejoin="round"/><path d="M50 86 40 40M50 86 60 40" stroke="#0b1020" stroke-width="3"/><g stroke="#0b1020" stroke-width="3"><circle cx="30" cy="28" r="11" fill="#ef4444"/><circle cx="50" cy="20" r="12" fill="#facc15"/><circle cx="70" cy="28" r="11" fill="#a855f7"/><circle cx="40" cy="38" r="9" fill="#fb7185"/><circle cx="60" cy="38" r="9" fill="#38bdf8"/></g><path d="M50 20h.1M30 28h.1M70 28h.1" stroke="#0b1020" stroke-width="5" stroke-linecap="round"/></svg>',
+      shield: '<svg viewBox="0 0 100 100"><path d="M50 6 88 20V50q0 28-38 44Q12 78 12 50V20Z" fill="#3b82f6" stroke="#0b1020" stroke-width="4" stroke-linejoin="round"/><path d="M50 16 78 26V50q0 20-28 33" fill="#60a5fa" opacity=".5"/><path d="M50 30q14 14 8 28-4 9-8 9t-8-9q-6-12 4-22 0 8 4 8 2-6 0-14z" fill="#fb923c" stroke="#0b1020" stroke-width="3" stroke-linejoin="round"/><path d="M50 50q6 6 2 12-2 3-2 3t-2-3q-4-6 2-12z" fill="#fde047"/></svg>',
+      dayoff: '<svg viewBox="0 0 100 100"><rect x="12" y="20" width="76" height="68" rx="10" fill="#fff" stroke="#0b1020" stroke-width="4"/><path d="M12 38h76V30q0-10-10-10H22q-10 0-10 10Z" fill="#22c55e" stroke="#0b1020" stroke-width="4"/><path d="M30 12v14M70 12v14" stroke="#0b1020" stroke-width="5" stroke-linecap="round"/><circle cx="50" cy="62" r="13" fill="#facc15" stroke="#0b1020" stroke-width="3"/><path d="M50 40v-4M50 88v-4M28 62h-4M76 62h-4M34 46l-3-3M66 46l3-3" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" transform="translate(0 -2)"/><path d="M62 78q6-4 12 0" stroke="#0b1020" stroke-width="3" fill="none" stroke-linecap="round"/></svg>',
+      pile: n => {
+        const R = { 1: [[2, 1], [1, 1]], 3: [[3, 1], [2, 1], [1, 1]], 5: [[4, .75], [3, .75], [2, .75], [1, .75]] }[n];
+        const s = R[0][1], w = 32 * s, st = w * .62, H = w + st * (R.length - 1), y0 = (96 - H) / 2;
+        return '<svg viewBox="0 0 100 96">' + R.map(([c], r) => { const y = y0 + (R.length - 1 - r) * st, x0 = 50 - c * w / 2; return Array.from({ length: c }, (_, k) => '<g transform="translate(' + (x0 + k * w) + ' ' + y + ') scale(' + s + ')"><use href="#ls-coin"/></g>').join(''); }).join('') + '</svg>';
+      }
+    },
+    cur: 0
+  };
+  const lsFmt = n => n.toLocaleString('pt-BR');
+  const lsCoin = s => '<svg viewBox="0 0 32 32" style="width:' + s + 'px;height:' + s + 'px"><use href="#ls-coin"/></svg>';
+  const lsNorm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  function lsPrice(c, ref) { return '<button type="button" class="ls-price" data-buy="' + ref + '"' + (c > coins ? ' disabled title="Moedas insuficientes"' : '') + '>' + lsCoin(22) + lsFmt(c) + '</button>'; }
+  function lsPane(cat, ci) {
+    const L = LOJA;
+    if (cat.id === 'cursos') return '<div class="ls-pane"><div class="ls-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Buscar curso pelo nome" aria-label="Buscar curso" autocomplete="off"></div><div class="ls-list"></div></div>';
+    if (cat.id === 'moedas') return '<div class="ls-pane"><div class="ls-grid">' + cat.items.map((x, i) => '<div class="ls-pc' + (x.hl ? ' ls-gold' : '') + '">' + (x.tag ? '<span class="ls-tag">' + x.tag + '</span>' : '') + '<div class="ls-big">' + L.svg.pile(x.k) + '</div><div><b>' + x.n + '</b><small>' + x.d + '</small></div><button type="button" class="ls-price ls-real" data-buy="' + ci + ':' + i + '">' + x.p + '</button></div>').join('') + '</div></div>';
+    return '<div class="ls-pane"><div class="ls-grid ls-two">' + cat.items.map((x, i) => '<div class="ls-pc"><div class="ls-big">' + L.svg[x.i] + '</div><div><b>' + x.n + '</b><small>' + x.d + '</small></div>' + lsPrice(x.c, ci + ':' + i) + '</div>').join('') + '</div></div>';
+  }
+  function lsCourses(box, q) {
+    const items = LOJA.cats[0].items, nq = lsNorm(q);
+    const l = items.filter(x => lsNorm(x[0]).includes(nq));
+    box.querySelector('.ls-list').innerHTML = l.length ? l.map(x => '<div class="ls-row"><div class="ls-ico">' + LOJA.svg.book(x[2]) + '</div><div class="ls-nm"><b>' + x[0] + '</b><small>' + x[1] + '</small></div>' + lsPrice(200, '0:' + items.indexOf(x)) + '</div>').join('') : '<div class="ls-empty">Nenhum curso encontrado para essa busca.</div>';
+  }
+  function lsGo(box, i) {
+    const L = LOJA, n = L.cats.length;
+    L.cur = (i + n) % n;
+    box.querySelector('.ls-rail').style.transform = 'translateX(-' + (L.cur * 100) + '%)';
+    box.querySelector('.ls-catn').textContent = L.cats[L.cur].n;
+    box.querySelector('.ls-catd').textContent = L.cats[L.cur].d;
+    box.querySelectorAll('.ls-dt').forEach((d, k) => d.classList.toggle('ls-on', k === L.cur));
+  }
+  function renderLoja(keep) {
+    const box = document.getElementById('pgLoja'), L = LOJA;
+    if (!keep) L.cur = 0;
+    const cur = L.cur;
+    box.innerHTML = '<svg width="0" height="0" style="position:absolute"><defs><g id="ls-coin"><circle cx="16" cy="16" r="14" fill="#facc15" stroke="#0b1020" stroke-width="2.5"/><circle cx="16" cy="16" r="9" fill="none" stroke="#a16207" stroke-width="2"/><path d="M11 14l2.5 2 2.5-4 2.5 4 2.5-2-1 6h-8z" fill="#a16207"/></g></defs></svg>' +
+      '<div class="ls-card"><div class="ls-head"><div style="flex:1"><h2>Nossa Loja</h2><small>Gaste suas moedas reais ou compre mais</small></div><div class="ls-bal" title="Seu saldo">' + lsCoin(24) + '<span>' + lsFmt(coins) + '</span></div></div><div class="ls-awn"></div>' +
+      '<div class="ls-sel"><button type="button" class="ls-arrow ls-prev" aria-label="Categoria anterior">‹</button><div class="ls-cat"><b class="ls-catn"></b><span class="ls-catd"></span></div><button type="button" class="ls-arrow ls-next" aria-label="Próxima categoria">›</button></div>' +
+      '<div class="ls-dots">' + L.cats.map((c, i) => '<button type="button" class="ls-dt" data-i="' + i + '" title="' + c.n + '" aria-label="' + c.n + '"></button>').join('') + '</div>' +
+      '<div class="ls-view"><div class="ls-rail">' + L.cats.map(lsPane).join('') + '</div></div></div>';
+    const inp = box.querySelector('.ls-search input');
+    lsCourses(box, '');
+    inp.addEventListener('input', () => lsCourses(box, inp.value));
+    box.querySelector('.ls-prev').addEventListener('click', () => lsGo(box, L.cur - 1));
+    box.querySelector('.ls-next').addEventListener('click', () => lsGo(box, L.cur + 1));
+    box.querySelector('.ls-dots').addEventListener('click', e => { const b = e.target.closest('.ls-dt'); if (b) lsGo(box, +b.dataset.i); });
+    box.addEventListener('click', lsClick);
+    box.style.setProperty('--x', 0);
+    const r = box.querySelector('.ls-rail'); r.style.transition = 'none'; lsGo(box, cur); void r.offsetWidth; r.style.transition = '';
+    box.scrollTop = 0;
+  }
+  async function lsClick(e) {
+    const b = e.target.closest('[data-buy]');
+    if (!b || b.disabled) return;
+    const [ci, i] = b.dataset.buy.split(':').map(Number), x = LOJA.cats[ci].items[i];
+    if (ci === 1) {
+      const ok = await jqDialog({ title: 'Comprar moedas?', message: x.n + ' por ' + x.p + '. O pagamento ainda não está integrado nesta versão.', ok: 'Entendi', cancel: 'Cancelar' });
+      if (ok) toast('O pagamento será iniciado aqui no futuro');
+      return;
+    }
+    const nome = ci === 0 ? x[0] : x.n, preco = ci === 0 ? 200 : x.c;
+    if (preco > coins) { toast('Moedas insuficientes'); return; }
+    const ok = await jqDialog({ title: 'Confirmar compra?', message: nome + ' por ' + lsFmt(preco) + ' moedas.', ok: 'Confirmar', cancel: 'Cancelar' });
+    if (!ok || preco > coins) return;
+    coins -= preco; renderStats();
+    toast('Compra realizada!');
+    const q = document.querySelector('#pgLoja .ls-search input'), v = q ? q.value : '';
+    renderLoja(true);
+    const q2 = document.querySelector('#pgLoja .ls-search input'); if (q2 && v) { q2.value = v; lsCourses(document.getElementById('pgLoja'), v); }
+  }
+  document.addEventListener('keydown', e => {
+    const box = document.getElementById('pgLoja');
+    if (box.hidden || document.getElementById('viewPage').hidden || document.querySelector('.jq-back')) return;
+    if (e.target.closest && e.target.closest('input,textarea,select')) return;
+    if (e.key === 'ArrowLeft') lsGo(box, LOJA.cur - 1);
+    if (e.key === 'ArrowRight') lsGo(box, LOJA.cur + 1);
+  });
   function renderLiga() {
     const box = document.getElementById('pgLiga');
     box.innerHTML = buildLiga(minhaLiga());
@@ -1794,6 +2101,8 @@ body.page-nt .theme-toggle{display:none}
     document.getElementById('pgPerfil').hidden = !isPerfil;
     document.getElementById('pgLiga').hidden = !(name === 'page' && pgv.dataset.page === 'MINHA LIGA');
     document.getElementById('pgReino').hidden = !(name === 'page' && pgv.dataset.page === 'NOSSO REINO');
+    document.getElementById('pgMissoes').hidden = !(name === 'page' && pgv.dataset.page === 'MINHAS MISSÕES');
+    document.getElementById('pgLoja').hidden = !(name === 'page' && pgv.dataset.page === 'NOSSA LOJA');
     const tt = document.getElementById('topbarTitle');
     if (name === 'newFilter') tt.textContent = 'Crie seu novo filtro:';
     else if (name === 'notebook') tt.textContent = currentNb ? currentNb.nome : '';
@@ -2257,9 +2566,11 @@ body.page-nt .theme-toggle{display:none}
     if (label === 'MINHA LIGA') renderLiga();
     if (label === 'MEU PERFIL') renderPerfil();
     if (label === 'NOSSO REINO') renderReino();
+    if (label === 'MINHAS MISSÕES') window.renderMissoes();
+    if (label === 'NOSSA LOJA') renderLoja();
     pageView.hidden = true;           // reinicia a animação de subida a cada abertura
     void pageView.offsetWidth;
-    if ((label === 'MEU PERFIL' || label === 'MINHA LIGA' || label === 'NOSSO REINO') && !mobileMQ.matches) setSidebarCollapsed(true);   // perfil abre com o menu lateral recolhido
+    if ((label === 'MEU PERFIL' || label === 'MINHA LIGA' || label === 'NOSSO REINO' || label === 'MINHAS MISSÕES' || label === 'NOSSA LOJA') && !mobileMQ.matches) setSidebarCollapsed(true);   // perfil abre com o menu lateral recolhido
     showView('page');
     placeTriangle();
   }
