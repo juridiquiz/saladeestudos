@@ -38,9 +38,18 @@ body.dark .app.sb-collapsed .sidebar-left::after{width:40px}
 .nf-bell:focus-visible,.nf-all:focus-visible,.nf-b:focus-visible,.nf-it:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 .nf-badge{position:absolute;top:-3px;right:-5px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#dc2626;color:#fff;font:700 11px/14px Fredoka,sans-serif;text-align:center;border:2px solid var(--page-bg,#fff);box-sizing:border-box;pointer-events:none}
 @media (min-width:769px){
-  .stats{position:relative}
-  .nf-bell{position:absolute;top:-40px;right:-10px}
+  .nf-bell{display:none!important}   /* no computador as notificações ficam no cartão da barra lateral direita */
 }
+.card.nf-side{height:430px;display:flex;flex-direction:column;overflow:hidden;background:var(--qs-surface,#fff);color:var(--qs-text,#131a2c);border-color:var(--qs-border,#cbd5e1)}
+.nf-side .nf-hd{padding:16px 18px 10px;border-bottom:1px solid var(--qs-border)}
+.nf-side .nf-hd h2{display:flex;align-items:center;gap:8px;font-size:19px}
+.nf-side .nf-hd h2 svg{width:22px;height:22px;flex:none}
+.nf-side .nf-cnt{min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:#dc2626;color:#fff;font:700 12px/20px Fredoka,sans-serif;text-align:center}
+.nf-side .nf-ls{flex:1;min-height:0}
+.nf-side .nf-it{padding:12px 18px}
+.nf-side .nf-it:first-child{border-top:0}
+.nf-side .nf-empty{border-top:0;flex:1;justify-content:center;padding:20px 24px 40px}
+.nf-side .nf-ic{width:36px;height:36px;font-size:17px}
 @media (max-width:768px){
   body.in-question .nf-bell{display:none}
 }
@@ -2088,7 +2097,7 @@ body.dark .q-tabs button[aria-expanded="true"] svg{color:#facc15}
   <div class="pf-cover pf-oth" id="pfCovO" role="img" aria-label="Capa do perfil"></div>
   <button type="button" class="pf-back pf-oth" id="pfBack" aria-label="Voltar">← Voltar</button>
   <div class="pf-head">
-    <button type="button" class="pf-av" id="pfAv" aria-label="Alterar foto de perfil"><svg id="pfAvSvg" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#2563eb"/><path d="M50 8 L30 52 H70 Z" fill="#1d4ed8"/><path d="M26 54 Q50 40 74 54 L70 60 Q50 50 30 60Z" fill="#facc15"/><circle cx="50" cy="66" r="15" fill="#f5d0b5"/><path d="M34 70 Q50 98 66 70 Q66 90 50 98 Q34 90 34 70Z" fill="#f1f5f9"/><circle cx="44" cy="64" r="1.8" fill="#0b1020"/><circle cx="56" cy="64" r="1.8" fill="#0b1020"/></svg></button>
+    <button type="button" class="pf-av" id="pfAv" aria-label="Alterar foto de perfil"></button>
     <div class="pf-av pf-oth pf-static" id="pfAvO" role="img" aria-label="Foto de perfil"></div>
     <div class="pf-id">
       <h2 id="pfNome">Maria Silva</h2>
@@ -2275,8 +2284,7 @@ body.dark .q-tabs button[aria-expanded="true"] svg{color:#facc15}
       <div class="stat"><svg><use href="#i-coin"/></svg><span id="nCoins">1000</span></div>
       <div class="stat"><svg><use href="#i-brain"/></svg><span id="nBrain">50%</span></div>
     </div>
-    <div class="card"></div>
-    <div class="card"></div>
+    <section class="card nf-side" id="nfSide" aria-label="Notificações"></section>
   </aside>
 
 </div>
@@ -4145,6 +4153,7 @@ window.renderMissoes=function(){
   const nfScrim = document.createElement('div'); nfScrim.className = 'nf-scrim'; nfScrim.hidden = true;
   const nfPanel = document.createElement('div'); nfPanel.className = 'nf-panel'; nfPanel.hidden = true; nfPanel.setAttribute('role', 'dialog'); nfPanel.setAttribute('aria-label', 'Notificações');
   document.body.append(nfScrim, nfPanel);
+  const nfSide = document.getElementById('nfSide');
   const nfOpen = () => !nfPanel.hidden;
   function nfBadge(ring) {
     const n = NF.filter(x => !x.lida).length, b = nfBell.querySelector('.nf-badge');
@@ -4167,8 +4176,10 @@ window.renderMissoes=function(){
       else if (n.done) act = '<span class="nf-st">' + (n.done === 'aceito' ? 'Convite aceito' : 'Convite recusado') + '</span>';
       return '<div class="nf-it' + (n.lida ? '' : ' un') + '" data-id="' + grEsc(n.id) + '" tabindex="0" role="button"><span class="nf-ic" style="--c:' + ic[1] + '" aria-hidden="true">' + ic[0] + '</span><div class="nf-tx">' + grEsc(n.txt) + '<small>' + nfAgo(n.t) + '</small>' + act + '</div></div>';
     };
-    nfPanel.innerHTML = '<div class="nf-hd"><h2>Notificações</h2>' + (un ? '<button type="button" class="nf-all" data-nf="all">Marcar tudo como lido</button>' : '') + '</div><div class="nf-ls">' +
-      (NF.length ? NF.map(it).join('') : '<div class="nf-empty"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M16 4a1.6 1.6 0 0 1 1.6 1.6v.7c3.6.8 6 3.9 6 7.7v4.5l2.4 3.4c.4.6 0 1.4-.8 1.4H6.8c-.8 0-1.2-.8-.8-1.4l2.4-3.4V14c0-3.8 2.4-6.9 6-7.7v-.7A1.6 1.6 0 0 1 16 4ZM12.5 26.5a3.5 3.5 0 0 0 7 0"/></svg><b>Nenhuma notificação por enquanto</b><span>Convites, desafios e conquistas aparecem aqui.</span></div>') + '</div>';
+    const hd = (cls) => '<div class="nf-hd"><h2>' + (cls ? '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4a1.6 1.6 0 0 1 1.6 1.6v.7c3.6.8 6 3.9 6 7.7v4.5l2.4 3.4c.4.6 0 1.4-.8 1.4H6.8c-.8 0-1.2-.8-.8-1.4l2.4-3.4V14c0-3.8 2.4-6.9 6-7.7v-.7A1.6 1.6 0 0 1 16 4Z" fill="#facc15" stroke="#0b1020" stroke-width="2.4" stroke-linejoin="round"/><path d="M12.5 26.5a3.5 3.5 0 0 0 7 0" fill="#a16207" stroke="#0b1020" stroke-width="2.4" stroke-linecap="round"/></svg>' : '') + 'Notificações' + (cls && un ? '<span class="nf-cnt">' + (un > 9 ? '9+' : un) + '</span>' : '') + '</h2>' + (un ? '<button type="button" class="nf-all" data-nf="all">Marcar tudo como lido</button>' : '') + '</div>';
+    const ls = '<div class="nf-ls">' + (NF.length ? NF.map(it).join('') : '<div class="nf-empty"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M16 4a1.6 1.6 0 0 1 1.6 1.6v.7c3.6.8 6 3.9 6 7.7v4.5l2.4 3.4c.4.6 0 1.4-.8 1.4H6.8c-.8 0-1.2-.8-.8-1.4l2.4-3.4V14c0-3.8 2.4-6.9 6-7.7v-.7A1.6 1.6 0 0 1 16 4ZM12.5 26.5a3.5 3.5 0 0 0 7 0"/></svg><b>Nenhuma notificação por enquanto</b><span>Convites, desafios e conquistas aparecem aqui.</span></div>') + '</div>';
+    nfPanel.innerHTML = hd(false) + ls;
+    nfSide.innerHTML = hd(true) + ls;
   }
   function nfPlace() {
     if (mobileMQ.matches) { nfPanel.style.top = nfPanel.style.right = nfPanel.style.left = ''; return; }
@@ -4179,22 +4190,22 @@ window.renderMissoes=function(){
   function nfClose(refocus) {
     if (!nfOpen()) return;
     NF.forEach(n => { if (!nfPend(n)) n.lida = true; });   // ao fechar, o que já foi visto vira "lido"; convites pendentes continuam chamando atenção
-    nfSave(); nfBadge();
+    nfSave(); nfBadge(); nfDraw();
     nfPanel.hidden = true; nfScrim.hidden = true; nfBell.setAttribute('aria-expanded', 'false');
     if (refocus) nfBell.focus();
   }
   function nfAdd(tipo, txt, extra) {
     NF.unshift(Object.assign({ id: 'n' + Date.now() + Math.random().toString(36).slice(2, 6), tipo, txt, t: Date.now(), lida: false }, extra || {}));
     if (NF.length > 50) NF.length = 50;
-    nfSave(); nfBadge(true); nfPontos(); if (nfOpen()) nfDraw();
+    nfSave(); nfBadge(true); nfPontos(); nfDraw();
   }
   function nfT(tipo, msg, extra) { toast(msg); nfAdd(tipo, msg, extra); }   // aviso rápido + registro no sino
-  function nfDone(inv, st) { NF.forEach(n => { if (n.inv === inv) { n.done = st; n.lida = true; } }); nfSave(); nfBadge(); if (nfOpen()) nfDraw(); }
+  function nfDone(inv, st) { NF.forEach(n => { if (n.inv === inv) { n.done = st; n.lida = true; } }); nfSave(); nfBadge(); nfDraw(); }
   nfBell.addEventListener('click', () => (nfOpen() ? nfClose(false) : nfShow()));
   nfScrim.addEventListener('click', () => nfClose(false));
   window.addEventListener('resize', () => { if (nfOpen()) nfPlace(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && nfOpen() && !document.querySelector('.jq-back')) { e.stopPropagation(); nfClose(true); } }, true);
-  nfPanel.addEventListener('click', e => {
+  const nfClick = e => {
     const b = e.target.closest('[data-nf]');
     if (b) {
       const a = b.dataset.nf;
@@ -4205,12 +4216,15 @@ window.renderMissoes=function(){
     }
     const it = e.target.closest('.nf-it'); if (!it) return;
     const n = NF.find(x => x.id === it.dataset.id); if (!n) return;
-    n.lida = true; nfSave(); nfClose(false);
+    n.lida = true; nfSave(); nfClose(false); nfBadge(); nfDraw();
     const gi = n.gid ? GR.groups.findIndex(g => g.id === n.gid) : -1;
     if (gi >= 0) grAbrir(gi); else openPage('MEU PERFIL');
-  });
+  };
+  nfPanel.addEventListener('click', nfClick); nfSide.addEventListener('click', nfClick);
+  nfSide.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('nf-it')) { e.preventDefault(); e.target.click(); } });
+  nfDraw();
   nfPanel.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('nf-it')) { e.preventDefault(); e.target.click(); } });
-  setInterval(() => { if (nfOpen()) nfDraw(); }, 60000);   // atualiza o "há X min"
+  setInterval(nfDraw, 60000);   // atualiza o "há X min"
   window.jqNotif = { add: nfAdd };   // para o back-end: jqNotif.add('duelo', 'texto', { gid })
 
   /* ===================== Grupos de estudo ===================== */
@@ -4858,9 +4872,15 @@ const SETS={
 const CATS=[{k:'subditos',n:'Súditos',d:'Gente simples do reino'},{k:'feiticeiros',n:'Feiticeiros',d:'Mestres das artes mágicas'},{k:'criaturas',n:'Criaturas',d:'Seres de Pindorama e além'}];
 const av=document.getElementById('pfAv'); if(!av) return;
 const KEY='jq-foto-perfil';          /* provisório: no back-end ficará na conta do usuário */
-const DEF=av.innerHTML;
-let cur=DEF;
-try{const r=JSON.parse(localStorage.getItem(KEY)||'null'); if(r&&SETS[r.c]&&SETS[r.c][r.g]&&SETS[r.c][r.g][r.i]){cur=avatar(SETS[r.c][r.g][r.i])}}catch(e){}
+let cur='';
+const okR=r=>r&&SETS[r.c]&&SETS[r.c][r.g]&&SETS[r.c][r.g][r.i];
+let sv=null; try{sv=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+if(!okR(sv)){   /* sem foto escolhida: sorteia um dos personagens da galeria e guarda, para não mudar a cada visita */
+  const c=CATS[Math.floor(Math.random()*CATS.length)].k, g=Math.random()<.5?'m':'f', L=SETS[c][g];
+  sv={c:c,g:g,i:Math.floor(Math.random()*L.length)};
+  try{localStorage.setItem(KEY,JSON.stringify(sv))}catch(e){}
+}
+cur=avatar(SETS[sv.c][sv.g][sv.i]);
 av.innerHTML=cur;
 window.jqAvatar={mine:()=>cur.replace(' id="pfAvSvg"',''),svg:r=>avatar(SETS[r.c][r.g][r.i]),pick:x=>({c:CATS[x%3].k,g:(x>>>2)%2?'m':'f',i:(x>>>3)%20})};
 let ov=null,st={cat:0,g:'f',i:-1},lastFocus=null;
