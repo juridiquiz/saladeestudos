@@ -231,6 +231,38 @@ body.in-filter .gear{display:none!important}
 body.in-filter .fp-trash{display:block!important}
 body:not(.in-filter) .fp-trash{display:none!important}
 .fp-trash:hover .theme-icon,.fp-trash:focus-visible .theme-icon{stroke:#dc2626}
+
+#rvP{padding:0 0 30px;color:var(--qs-text)}
+#rvP .back{font:500 13px Roboto,sans-serif;color:var(--qs-muted);margin:0 0 14px;display:block}
+#rvP .rv-sec{display:flex;align-items:center;gap:10px;margin:6px 0 16px}#rvP .rv-sec h2{margin:0;font:700 24px Fredoka,sans-serif}#rvP .rv-sec i{flex:1;height:1px;background:var(--qs-border)}
+#rvP .rv-sub{margin:-6px 0 18px;color:var(--qs-muted);font:400 15px Roboto,sans-serif}
+#rvP .rv-g{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#rvP .rv-c{position:relative;display:flex;flex-direction:column;gap:14px;text-align:left;padding:22px 24px;border-radius:20px;background:var(--qs-surface);border:1px solid color-mix(in srgb,var(--c) 55%,var(--qs-border));color:var(--qs-text);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--c) 30%,transparent);overflow:hidden}
+#rvP .rv-c::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 14%,transparent),transparent 60%);pointer-events:none}
+#rvP .rv-ic{width:60px;height:60px;border-radius:16px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 20%,transparent);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+#rvP .rv-ic svg{width:34px;height:34px;fill:none;stroke:var(--c);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#rvP .rv-c h3{margin:0;font:600 21px Fredoka,sans-serif}
+#rvP .rv-c p{margin:0;color:var(--qs-muted);font:400 14.5px/1.45 Roboto,sans-serif}
+#rvP .rv-f{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:4px}
+#rvP .rv-n{font:600 13px Roboto,sans-serif;color:var(--qs-muted)}#rvP .rv-n b{display:inline-block;min-width:34px;text-align:center;padding:3px 10px;margin-left:6px;border-radius:999px;background:var(--qs-header);color:var(--qs-text)}
+#rvP .rv-go{display:flex;align-items:center;gap:6px;font:700 13px Roboto,sans-serif;letter-spacing:.04em;color:var(--c)}#rvP .rv-go svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#rvP .rv-box{max-width:560px;margin:34px auto 0;padding:34px 30px 30px;border-radius:22px;background:var(--qs-surface);border:1px solid var(--qs-border);text-align:center}
+#rvP .rv-box .rv-ic{margin:0 auto 14px;--c:#facc15}
+#rvP .rv-box h2{margin:0 0 20px;font:600 26px Fredoka,sans-serif}
+#rvP .rv-lb{display:block;text-align:left;margin:0 0 6px;font:600 11px Roboto,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--qs-muted)}
+#rvP .ms{text-align:left}
+#rvP .rv-ok{margin-top:22px;width:100%;height:50px;border:0;border-radius:14px;background:#facc15;color:#0b1020;font:700 16px Roboto,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 4px 0 #a16207;cursor:pointer}
+#rvP .ms-o .rd{width:20px;height:20px;flex:none;border-radius:50%;border:2px solid var(--qs-muted);display:grid;place-items:center}
+#rvP .ms-o.sel{background:color-mix(in srgb,#facc15 14%,transparent)}#rvP .ms-o.sel .rd{border-color:#facc15}#rvP .ms-o.sel .rd::after{content:'';width:10px;height:10px;border-radius:50%;background:#facc15}
+@media(max-width:768px){#rvP{padding:6px 16px 30px}#rvP .rv-g{grid-template-columns:1fr}#rvP .rv-c{padding:18px}#rvP .rv-box{margin-top:18px;padding:26px 18px 22px}#rvP .rv-sec h2{font-size:21px}}
+
+#pgStat.rv-mode{margin-top:0!important}
+#rvP{padding-top:6px}
+#rvP .back{border:0;background:none;padding:0;cursor:pointer}
+#rvP .rv-c{font-family:inherit}
+#rvP .rv-vz{margin:0;font:600 13.5px Roboto,sans-serif;color:var(--qs-muted)}
+#rvP .rv-ok:disabled{opacity:.5;cursor:not-allowed;box-shadow:none}
+#rvP .rv-ok:not(:disabled):active{transform:translateY(3px);box-shadow:none}
 </style>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -2026,6 +2058,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
 .ms-f button{border:0;border-radius:10px;padding:8px 14px;font:600 13.5px Fredoka,sans-serif;cursor:pointer}
 .ms-clr{background:transparent;color:var(--qs-muted)}
 .ms-ok{background:#facc15;color:#0b1020;box-shadow:0 2px 0 #a16207}
+.ms-uni .ms-f{display:none}.ms-uni .ms-cb{border-radius:50%}.ms-uni .ms-sel .ms-cb{background:transparent}.ms-uni .ms-sel .ms-cb svg{display:none}.ms-uni .ms-sel .ms-cb::after{content:'';width:10px;height:10px;border-radius:50%;background:#facc15}.ms-uni .ms-btn:not(.ms-on) .ms-t{color:var(--qs-muted)}
 .ms-f button:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 @media (max-width:768px){.ms-l{max-height:min(46vh,280px)}.ms-o{padding:12px 10px}}
 </style>
@@ -2714,7 +2747,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   }
   // Reportar erro na questão (3 passos: tipo -> explicação -> agradecimento). Provisório: guarda em localStorage; depois vai para o servidor.
   function reportarErro() {
-    const q = mockQuestions[qIndex], prev = document.activeElement;
+    const q = QL()[qIndex], prev = document.activeElement;
     const back = document.createElement('div'); back.className = 'jq-back';
     const dlg = document.createElement('div'); dlg.className = 'jq-dlg'; dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-labelledby', 'rpT');
     back.appendChild(dlg); document.body.appendChild(back);
@@ -2767,10 +2800,11 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   /* ---- Disciplinas | Provas: só as primeiras aparecem (6 no celular, 3 no computador); "Ver Mais" mostra o resto ---- */
   const ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII', 'XXXIII', 'XXXIV', 'XXXV', 'XXXVI', 'XXXVII'];
   const PROVA_IC = "<i class=\"nb-chip\" style=\"--c:#facc15\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4h6v3H9zM9 14l2 2 4-4\"/></svg></i>";
-  const mkProvas = () => {   // 37º a 20º EOAB: mesmo caderno de "Eleitoral" (cor, ícone, contador), só muda o nome
-    const base = notebooks.find(n => n.nome === 'Eleitoral') || notebooks[0] || {};
+  const mkProvas = (nbs, fase) => {   // 37º a 20º EOAB: mesmo caderno de "Eleitoral" (cor, ícone, contador), só muda o nome. fase: '' (1ª fase, objetiva) ou ' · 2ª fase' (subjetiva)
+    nbs = nbs || notebooks; fase = fase || '';
+    const base = nbs.find(n => n.nome === 'Eleitoral') || nbs[0] || {};
     const out = [];
-    for (let n = 37; n >= 20; n--) out.push(Object.assign({}, base, { icoHtml: PROVA_IC, cor: '#facc15', id: 'prova-' + n, nome: n + 'º EOAB (' + ROM[n] + ')', filters: [], pre: true, prova: true }));
+    for (let n = 37; n >= 20; n--) out.push(Object.assign({}, base, { icoHtml: PROVA_IC, cor: '#facc15', id: 'prova-' + (fase ? 's-' : '') + n, nome: n + 'º EOAB (' + ROM[n] + ')' + fase, filters: [], pre: true, prova: true }));
     return out;
   };
   let provas = mkProvas();
@@ -2827,7 +2861,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   // Página do filtro (antes das questões). Total/estatísticas provisórios: virão do banco de dados.
   function fpStatsOf(f) {
     const st = f.states || (f.states = newStates());
-    const done = st.map((x, i) => ({ x, q: mockQuestions[i] })).filter(o => o.x.chosen);
+    const done = st.map((x, i) => ({ x, q: (f.qs || mockQuestions)[i] })).filter(o => o.x.chosen);
     const hits = done.filter(o => o.x.chosen === o.q.gabarito).length;
     return { st, total: st.length, done, resolved: done.length, hits, errs: done.length - hits };
   }
@@ -2841,7 +2875,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     const f = currentFl, S = fpStatsOf(f), $ = id => document.getElementById(id);
     const pend = S.total - S.resolved, pct = S.total ? Math.round(S.resolved / S.total * 100) : 0;
     const info = [f.tipo, f.disc, f.assunto, f.ano].filter(Boolean).join(' · ');
-    $('fpBack').textContent = f.tmp ? '‹ Voltar' : '‹ Voltar ao caderno'; $('fpTrash').hidden = !!f.tmp;
+    $('fpBack').textContent = f.rev ? '‹ Voltar para Revisão' : f.tmp ? '‹ Voltar' : '‹ Voltar ao caderno'; $('fpTrash').hidden = !!f.tmp;
     $('fpHero').style.setProperty('--c', f.cor);
     $('fpHero').innerHTML = '<span class="dot"></span><span>' + (info ? mgEsc(info) : f.tmp ? mgEsc(f.nome) : 'Filtro do caderno “' + mgEsc(currentNb ? currentNb.nome : '') + '”') + '</span>';
     $('fpCount').innerHTML = '<div class="fp-tile"><b>' + S.total + '</b><span>Questões</span></div><div class="fp-tile ok"><b>' + S.resolved + '</b><span>Resolvidas</span></div><div class="fp-tile pend"><b>' + pend + '</b><span>Pendentes</span></div>';
@@ -2929,6 +2963,8 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   const SEC_LABELS = Object.keys(SEC);
   function renderSec(label) {
     const x = SEC[label], box = document.getElementById('pgStat');
+    box.classList.toggle('rv-mode', label === 'REVISÃO');
+    if (label === 'REVISÃO') { rvRender('hub'); box.scrollTop = 0; return; }
     box.style.setProperty('--hc', x.c); box.style.setProperty('--hc2', x.c);
     box.innerHTML = '<div class="st-card"><div class="st-head"><svg viewBox="0 0 24 24" aria-hidden="true" style="color:#fff"><use href="#' + x.ic + '"/></svg><h2>' + x.t + '</h2></div><div class="st-body"><div class="st-art"><svg viewBox="0 0 24 24" aria-hidden="true" style="color:' + x.c + '"><use href="#' + x.ic + '"/></svg></div><p class="st-msg">' + x.m + '</p><button type="button" class="st-btn" data-st="' + x.a + '">' + x.b + '</button></div></div>';
     box.scrollTop = 0;
@@ -3489,6 +3525,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   ];
   let qIndex = 0;
   let qStates = [];   // estado por questão (resposta, comentários, anotação); no futuro virá do banco
+  const QL = () => (currentFl && currentFl.qs) || mockQuestions;   // questões do filtro aberto (a Revisão usa uma lista própria)
   const newStates = () => mockQuestions.map(() => ({ chosen: null, comments: null, notes: [] }));
   // Comentários de outros usuários (mock): no futuro virão do banco de dados
   const mockComments = [
@@ -3630,7 +3667,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     document.getElementById('qsOk').style.width = ok + '%'; document.getElementById('qsEr').style.width = (100 - ok) + '%';
     document.getElementById('qsOkT').textContent = ok + '%'; document.getElementById('qsErT').textContent = (100 - ok) + '%';
     document.getElementById('qsBar').setAttribute('aria-label', ok + '% acertaram e ' + (100 - ok) + '% erraram');
-    document.getElementById('qsYou').textContent = c ? (c === mockQuestions[qIndex].gabarito ? 'Você está entre os ' + ok + '% que acertaram.' : 'Você está entre os ' + (100 - ok) + '% que erraram.') : '';
+    document.getElementById('qsYou').textContent = c ? (c === QL()[qIndex].gabarito ? 'Você está entre os ' + ok + '% que acertaram.' : 'Você está entre os ' + (100 - ok) + '% que erraram.') : '';
   }
 
   function initials(name) {
@@ -3699,9 +3736,9 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
 
   function renderQuestion(i) {
     qIndex = i;
-    const q = mockQuestions[i], st = qStates[i];
+    const q = QL()[i], st = qStates[i];
     const pad = n => String(n).padStart(2, '0');
-    document.getElementById('qNum').textContent = pad(i + 1) + ' de ' + pad(mockQuestions.length);   // ex.: 01 de 03 · 20 de 627 (zero só nas unidades, até 09)
+    document.getElementById('qNum').textContent = pad(i + 1) + ' de ' + pad(QL().length);   // ex.: 01 de 03 · 20 de 627 (zero só nas unidades, até 09)
     const idEl = document.getElementById('qId');
     idEl.textContent = '';
     const hash = document.createElement('span');
@@ -3741,10 +3778,10 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
       showResult(st.chosen);
     }
     document.getElementById('qPrev').hidden = i === 0;
-    document.getElementById('qNext').hidden = i === mockQuestions.length - 1;
+    document.getElementById('qNext').hidden = i === QL().length - 1;
   }
   function goTo(i) {   // "Próxima" aparece mesmo sem responder; "Anterior" só quando existe questão anterior
-    if (i < 0 || i >= mockQuestions.length) return;
+    if (i < 0 || i >= QL().length) return;
     qStates[qIndex].comments = comments; qStates[qIndex].notes = notes;
     renderQuestion(i);
     window.scrollTo({ top: 0 });
@@ -3755,7 +3792,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   document.getElementById('qOptions').addEventListener('change', () => { const b = document.getElementById('qAnswerBtn'); if (b.dataset.mode === 'answer') b.disabled = false; });
 
   function showResult(value) {
-    const gab = mockQuestions[qIndex].gabarito;
+    const gab = QL()[qIndex].gabarito;
     const correct = value === gab;
     const fb = document.getElementById('qFeedback');
     fb.className = 'q-feedback ' + (correct ? 'ok' : 'err');
@@ -3770,7 +3807,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
       if (v === gab) o.classList.add('is-correct');
       else if (v === value) o.classList.add('is-wrong');
     });
-    { const ab = document.getElementById('qAnswerBtn'), last = qIndex === mockQuestions.length - 1; ab.dataset.mode = last ? 'end' : 'next'; ab.textContent = last ? 'Concluir' : 'Próxima'; ab.disabled = false; }
+    { const ab = document.getElementById('qAnswerBtn'), last = qIndex === QL().length - 1; ab.dataset.mode = last ? 'end' : 'next'; ab.textContent = last ? 'Concluir' : 'Próxima'; ab.disabled = false; }
     setGabaritoLocked(false);   // gabarito comentado e estatísticas liberados após responder
     renderQStats();
     return correct;
@@ -3845,7 +3882,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     await deleteFilter(f);
     if (!nb.filters.includes(f)) { currentFl = null; showView('notebook'); }   // excluído: volta para o caderno
   });
-  document.getElementById('fpBack').addEventListener('click', () => { if (currentFl && currentFl.tmp) { currentNb = null; showView('home'); } else showView('notebook'); });
+  document.getElementById('fpBack').addEventListener('click', () => { if (currentFl && currentFl.rev) { currentNb = null; openPage('REVISÃO'); } else if (currentFl && currentFl.tmp) { currentNb = null; showView('home'); } else showView('notebook'); });
   document.getElementById('qHome').addEventListener('click', () => { setSidebarCollapsed(false); showView('home'); if (typeof dashShow === 'function') dashShow('dash'); });
   document.getElementById('fpQBack').addEventListener('click', () => { renderFilterPage(); setSidebarCollapsed(false); showView('filter'); });
   document.getElementById('fpReset').addEventListener('click', async () => {
@@ -3931,11 +3968,13 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     b.addEventListener('click', () => {
       const t = b.textContent.trim();
       if (t === 'SALA DE ESTUDOS') {
-        setActiveMenu(b);
+        setActiveMenu(b); setBanco('obj');
         brain = 0; renderStats();   // volta ao valor inicial (teste)
         dashShow('dash'); showView('home');
       } else if (t === 'QUESTÕES OBJETIVAS') {   // vai para o mesmo destino do card "Questões por assunto"
-        setActiveMenu(b); dashShow('resolver'); showView('home');
+        setActiveMenu(b); setBanco('obj'); dashShow('resolver'); showView('home');
+      } else if (t === 'QUESTÕES SUBJETIVAS') {   // réplica da página das objetivas, com banco próprio (2ª fase)
+        setActiveMenu(b); setBanco('sub'); dashShow('resolver'); showView('home');
       } else if (PAGES.includes(t)) openPage(t);
     });
   });
@@ -4415,10 +4454,27 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   const D_META = OF_Q;
   const D_TRIO = [['Ética Profissional', 'Ética Profissional'], ['Processo Penal', 'Processual Penal'], ['Constitucional', 'Constitucional']];   // metas sugeridas de hoje (provisório: virão do plano do aluno)
   const D_ASS = { 'Ética Profissional': ['Advogado: direitos e deveres', 'Honorários', 'Sigilo profissional', 'Processo disciplinar'], 'Constitucional': ['Direitos fundamentais', 'Controle de constitucionalidade', 'Organização do Estado', 'Poderes'], 'Civil': ['Obrigações', 'Contratos', 'Família', 'Sucessões'], 'Penal': ['Teoria do crime', 'Penas', 'Crimes em espécie', 'Prescrição'], 'Processual Civil': ['Recursos', 'Prazos', 'Procedimento comum', 'Execução'], 'Processual Penal': ['Inquérito', 'Provas', 'Recursos', 'Prisões'], 'Administrativo': ['Atos administrativos', 'Licitações', 'Servidores', 'Responsabilidade civil'], 'Trabalho': ['Contrato', 'Jornada', 'Rescisão', 'Verbas'], 'Tributário': ['Competência', 'Princípios', 'Crédito tributário', 'Impostos'], 'Empresarial': ['Sociedades', 'Títulos de crédito', 'Falência', 'Contratos'] };   // assuntos de exemplo: virão do banco
-  const rvCache = {};
+  let rvCache = {};
+  /* ---- Dois bancos de questões, cada um com seus cadernos, provas e filtros (no back-end serão duas tabelas) ----
+     'obj' = 1ª fase (objetivas, provas de 80 questões) · 'sub' = 2ª fase (subjetivas: discursivas e peça) */
+  let banco = 'obj';
+  const BANCOS = {};
+  const bancoAtual = b => (b === banco ? { notebooks, provas, rvCache } : BANCOS[b]);
+  const RVM = {};   // menus do "Resolver agora", para limpar a seleção ao trocar de banco
+  function setBanco(b) {
+    if (b === banco) return;
+    BANCOS[banco] = { notebooks, provas, rvCache };
+    if (!BANCOS[b]) { const nbs = jqSeed(); BANCOS[b] = { notebooks: nbs, provas: mkProvas(nbs, ' · 2ª fase'), rvCache: {} }; }
+    ({ notebooks, provas, rvCache } = BANCOS[b]); banco = b;
+    more.nb = false; more.pv = false;
+    msFecha(false);
+    Object.values(RVM).forEach(m => { m.M.values = []; m.A.values = []; m.P.values = []; });
+    renderNotebooks();
+  }
   const $d = id => document.getElementById(id);
   /* ----- Menu suspenso com pesquisa e caixas de seleção (filtro de várias opções) ----- */
   const msNorm = t => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const RV_DISC = ['Ética Profissional','Direito Constitucional','Direito Civil','Direito Processual Civil','Direito Penal','Direito Processual Penal','Direito Tributário','Direito Administrativo','Direito do Trabalho','Direito Processual do Trabalho','Direito Empresarial','Filosofia do Direito','Direitos Humanos','Direito Eleitoral','Direito Internacional','Direito Financeiro','Direito Ambiental','ECA','Direito do Consumidor','Direito Previdenciário'];
   let msAberto = null;
   function msFecha(foco) { if (!msAberto) return; const m = msAberto; msAberto = null; m.pn.hidden = true; m.btn.setAttribute('aria-expanded', 'false'); if (foco) m.btn.focus(); }
   document.addEventListener('mousedown', e => { if (msAberto && !msAberto.root.contains(e.target)) msFecha(false); });
@@ -4426,7 +4482,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   function makeMulti(root, o) {   // o: { todas: 'Todas as matérias', opcoes: () => [..], onChange }
     let sel = [];
     const CHK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-    root.classList.add('ms');
+    root.classList.add('ms'); if (o.unica) root.classList.add('ms-uni');
     root.innerHTML = '<button type="button" class="ms-btn" aria-haspopup="listbox" aria-expanded="false"><span class="ms-t"></span><svg class="ms-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>' +
       '<div class="ms-pn" hidden><div class="ms-s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input type="text" class="ms-q" placeholder="Pesquisar…" autocomplete="off" spellcheck="false"></div>' +
       '<div class="ms-l" role="listbox" aria-multiselectable="true" tabindex="-1"></div>' +
@@ -4442,7 +4498,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     function linhas() {
       const ops = o.opcoes(), t = msNorm(q.value.trim());
       const row = (v, txt, on, all) => '<div class="ms-o' + (on ? ' ms-sel' : '') + '" role="option" tabindex="-1" aria-selected="' + on + '"' + (all ? ' data-all="1"' : ' data-v="' + mgEsc(v) + '"') + '><i class="ms-cb">' + CHK + '</i><span>' + mgEsc(txt) + '</span></div>';
-      let h = !t ? row('', o.todas, sel.length === 0, true) : '';
+      let h = !t && !o.unica ? row('', o.todas, sel.length === 0, true) : '';
       const vis = ops.filter(x => !t || msNorm(x).includes(t));
       h += vis.map(x => row(x, x, sel.includes(x), false)).join('');
       if (!vis.length) h += '<div class="ms-vz">Nenhum resultado</div>';
@@ -4461,6 +4517,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     q.addEventListener('input', linhas);
     list.addEventListener('click', e => {
       const r = e.target.closest('.ms-o'); if (!r) return;
+      if (o.unica && !r.dataset.all) { sel = [r.dataset.v]; muda(); msFecha(true); return; }
       if (r.dataset.all) sel = []; else { const v = r.dataset.v; sel = sel.includes(v) ? sel.filter(x => x !== v) : sel.concat(v); }
       muda(); const nr = list.querySelector(r.dataset.all ? '[data-all]' : '[data-v="' + CSS.escape(r.dataset.v) + '"]'); if (nr) nr.focus({ preventScroll: true });
     });
@@ -4486,15 +4543,61 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     A = makeMulti($d(p + 'A'), { todas: 'Todos os assuntos', opcoes: assuntos });
     const P = makeMulti($d(p + 'P'), { todas: 'Todas as provas', opcoes: () => provas.map(n => n.nome) });
     $d(p + 'Go').addEventListener('click', () => { msFecha(false); rvStart(M.values, A.values, P.values); });
+    RVM[p] = { M, A, P };
   }
-  function rvStart(disc, ass, prova) {
+  function rvStart(disc, ass, prova, tipo) {
     const L = v => Array.isArray(v) ? v : (v ? [v] : []), D = L(disc), S = L(ass), P = L(prova);
-    const key = [D.join(';'), S.join(';'), P.join(';')].join('|');
+    const key = [D.join(';'), S.join(';'), P.join(';'), tipo || ''].join('|');
     const rs = a => a.length > 2 ? a.slice(0, 2).join(', ') + ' +' + (a.length - 2) : a.join(', ');
     let f = rvCache[key];
-    if (!f) { const nome = [rs(D), rs(S), rs(P)].filter(Boolean).join(' · ') || 'Todas as questões'; f = rvCache[key] = { id: 'rv' + (++uid), nome, cor: '#facc15', tipo: '', disc: D.join(', '), assunto: S.join(', '), ano: P.join(', '), discs: D, assuntos: S, provas: P, tmp: true }; }
+    if (!f) { const nome = [rs(D), rs(S), rs(P)].filter(Boolean).join(' · ') || 'Todas as questões'; f = rvCache[key] = { id: 'rv' + (++uid), nome, cor: '#facc15', tipo: tipo || '', rev: !!tipo, disc: D.join(', '), assunto: S.join(', '), ano: P.join(', '), discs: D, assuntos: S, provas: P, tmp: true }; }
     currentNb = D.length === 1 ? (notebooks.find(n => n.nome === D[0]) || null) : null;
     openFilter(f);
+  }
+
+  /* ===================== Revisão ===================== */
+  const RV_X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9l6 6M15 9l-6 6"/><circle cx="12" cy="12" r="9"/></svg>';
+  const RV_FIRE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 2.5-5 .3 1.7 1 2.7 2 3C10 8 10 5 12 2z"/><path d="M3 21h18"/></svg>';
+  const RV_ARR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  function rvErradas() {   // questões que o usuário respondeu e errou (em qualquer caderno ou filtro)
+    const all = [], out = new Map();
+    const B = bancoAtual('obj');
+    B.notebooks.concat(B.provas).forEach(n => (n.filters || []).forEach(f => all.push(f)));
+    Object.values(B.rvCache).forEach(f => all.push(f));
+    all.forEach(f => (f.states || []).forEach((x, i) => { const q = (f.qs || mockQuestions)[i]; if (q && x.chosen && x.chosen !== q.gabarito) out.set(q.id, q); }));
+    return [...out.values()];
+  }
+  function rvErrei() {
+    const lista = rvErradas(), msg = document.getElementById('rvVz');
+    if (!lista.length) { if (msg) msg.hidden = false; return; }
+    const f = { id: 'rv-erros', nome: 'Questões que eu errei', cor: '#f87171', tipo: 'Revisão', rev: true, tmp: true, disc: '', assunto: 'Questões que eu errei', ano: '', qs: lista, states: lista.map(() => ({ chosen: null, comments: null, notes: [] })) };
+    currentNb = null; openFilter(f);
+  }
+  function rvRender(tela) {
+    setBanco('obj');   // a Revisão trabalha com o banco das questões objetivas
+    const box = document.getElementById('pgStat');
+    if (tela === 'hub') {
+      const n = rvErradas().length;
+      box.innerHTML = '<div id="rvP"><button type="button" class="back" id="rvBack">‹ Voltar ao painel</button>' +
+        '<div class="rv-sec"><h2>Revisão</h2><i></i></div><p class="rv-sub">Escolha como você quer revisar hoje.</p><div class="rv-g">' +
+        '<button type="button" class="rv-c" id="rvErrei" style="--c:#f87171"><div class="rv-ic">' + RV_X + '</div><h3>Questões que eu errei</h3><p>Refaça as questões que você já respondeu e errou, até fixar de vez.</p>' +
+        '<p class="rv-vz" id="rvVz" hidden>Você ainda não errou nenhuma questão. Resolva algumas e volte aqui!</p>' +
+        '<div class="rv-f"><span class="rv-n">Questões:<b>' + n + '</b></span><span class="rv-go">REVISAR ' + RV_ARR + '</span></div></button>' +
+        '<button type="button" class="rv-c" id="rvMais" style="--c:#facc15"><div class="rv-ic">' + RV_FIRE + '</div><h3>Questões dos assuntos mais cobrados</h3><p>Escolha uma disciplina e revise os assuntos que mais caem na prova da OAB.</p>' +
+        '<div class="rv-f"><span class="rv-n">Disciplinas:<b>' + RV_DISC.length + '</b></span><span class="rv-go">ESCOLHER ' + RV_ARR + '</span></div></button></div></div>';
+      document.getElementById('rvBack').addEventListener('click', irEstudar);
+      document.getElementById('rvErrei').addEventListener('click', rvErrei);
+      document.getElementById('rvMais').addEventListener('click', () => rvRender('materia'));
+    } else {
+      box.innerHTML = '<div id="rvP"><button type="button" class="back" id="rvBack">‹ Voltar para Revisão</button>' +
+        '<div class="rv-box"><div class="rv-ic">' + RV_FIRE + '</div><h2>Qual matéria você deseja revisar?</h2><span class="rv-lb">Matéria</span>' +
+        '<div id="rvMat" data-lab="Matéria"></div><button type="button" class="rv-ok" id="rvOk" disabled>Revisar</button></div></div>';
+      const ok = document.getElementById('rvOk');
+      const ms = makeMulti(document.getElementById('rvMat'), { unica: true, todas: 'Selecione uma matéria', opcoes: () => RV_DISC, onChange: v => { ok.disabled = !v.length; } });
+      document.getElementById('rvBack').addEventListener('click', () => rvRender('hub'));
+      ok.addEventListener('click', () => { const v = ms.values[0]; if (v) rvStart([v], [], [], 'Mais cobrados'); });
+    }
+    box.scrollTop = 0;
   }
   function dashShow(mode) {
     $d('dash').hidden = mode !== 'dash'; $d('hmArea').hidden = mode === 'dash';
@@ -4504,9 +4607,9 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     window.scrollTo(0, 0); const c = document.getElementById('content'); if (c) c.scrollTop = 0;
   }
   function perfCalc() {
-    const all = []; notebooks.forEach(n => (n.filters || []).forEach(f => all.push(f))); Object.values(rvCache).forEach(f => all.push(f));
+    const all = []; ['obj', 'sub'].forEach(b => { const B = bancoAtual(b); if (!B) return; B.notebooks.forEach(n => (n.filters || []).forEach(f => all.push(f))); Object.values(B.rvCache).forEach(f => all.push(f)); });
     let d = 0, h = 0;
-    all.forEach(f => (f.states || []).forEach((x, i) => { if (x.chosen) { d++; if (mockQuestions[i] && x.chosen === mockQuestions[i].gabarito) h++; } }));
+    all.forEach(f => (f.states || []).forEach((x, i) => { if (x.chosen) { d++; const qq = (f.qs || mockQuestions)[i]; if (qq && x.chosen === qq.gabarito) h++; } }));
     return { d, h };
   }
   function dashRefresh() {
@@ -4559,6 +4662,7 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
     const SOON = { raiox: 'O Raio-X do Exame', esqueletos: 'Os esqueletos de peças', discursivas: 'As questões discursivas' };
     $d('dash').addEventListener('click', e => {
       const c = e.target.closest('.d-card'); if (!c) return; const a = c.dataset.d;
+      if (a === 'resolver' || a === 'provas' || a === 'simulados') setBanco('obj');
       if (a === 'resolver') dashShow('resolver'); else if (a === 'provas' || a === 'simulados') dashShow('provas');
       else toast(SOON[a] + ' estará disponível em breve.');
     });
