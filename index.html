@@ -1562,6 +1562,59 @@ body.reduz-mov .item-card .nb-chip svg{animation:none!important}
   #viewQuestion .qsub{display:none}
   .q-ficha li{padding:3px 9px 3px 7px;font-size:12px}
 }
+#pnRoot .pn-cM .pn-grid{display:grid;grid-auto-flow:row;grid-template-columns:repeat(6,1fr);grid-template-rows:none;grid-auto-columns:auto;gap:8px;max-width:340px;margin:4px auto 0}
+#pnRoot .pn-cM .pn-grid i{aspect-ratio:1/1;width:auto;height:auto}
+body.banco-sub #hmRvBox .d-qf>div:nth-child(3),.hm-tab[hidden]{display:none}
+/* Raio-X do Exame */
+#hmRaioX{max-width:760px}
+.rx-lead{margin:2px 0 16px;color:var(--qs-muted);font:400 15px/1.5 Roboto,sans-serif}
+.rx-tabs{display:flex;border-bottom:1px solid var(--qs-border);margin:0 0 18px}
+.rx-tab{flex:1;padding:12px 8px;border:0;background:none;color:var(--qs-muted);font:600 17px Fredoka,sans-serif;border-bottom:3px solid transparent;margin-bottom:-1px;cursor:pointer}
+.rx-tab.rx-on{color:var(--qs-text);border-color:#facc15}
+.rx-kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:6px}
+.rx-kpi div{padding:12px 10px;border:1px solid var(--qs-border);border-radius:12px;background:var(--qs-header);color:var(--qs-muted);font:500 12.5px/1.25 Roboto,sans-serif;text-align:center}
+.rx-kpi b{display:block;margin-bottom:3px;color:#facc15;font:600 24px Fredoka,sans-serif}
+.rx-h{margin:22px 0 4px;font:600 19px Fredoka,sans-serif;color:var(--qs-text)}
+.rx-nt{margin:0 0 12px;color:var(--qs-muted);font:400 13px/1.45 Roboto,sans-serif}
+.rx-q{display:grid;gap:7px}
+.rx-qr{display:grid;grid-template-columns:minmax(120px,190px) 1fr 24px;align-items:center;gap:10px;font:500 13.5px Roboto,sans-serif;color:var(--qs-text)}
+.rx-qr b{text-align:right;font-variant-numeric:tabular-nums}
+.rx-qr i,.rx-ar i{display:block;height:9px;border-radius:99px;background:var(--qs-header);border:1px solid var(--qs-border);overflow:hidden}
+.rx-qr u,.rx-ar u{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#facc15,#f59e0b)}
+.rx-ds{display:grid;gap:8px}
+.rx-d{border:1px solid var(--qs-border);border-radius:12px;background:var(--qs-header);overflow:hidden}
+.rx-d summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 14px;cursor:pointer;list-style:none;font:600 15px Fredoka,sans-serif;color:var(--qs-text)}
+.rx-d summary::-webkit-details-marker{display:none}
+.rx-d summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--qs-muted);border-bottom:2px solid var(--qs-muted);transform:rotate(45deg);flex:none;margin-left:4px;transition:transform .2s}
+.rx-d[open] summary::after{transform:rotate(-135deg)}
+.rx-d summary em{margin-left:auto;font:500 12.5px Roboto,sans-serif;font-style:normal;color:var(--qs-muted)}
+.rx-d>*:not(summary){margin-left:14px;margin-right:14px}
+.rx-d>:last-child{margin-bottom:14px}
+.rx-ar{display:grid;grid-template-columns:minmax(120px,1fr) 90px 28px;align-items:center;gap:10px;padding:5px 0;font:400 13.5px Roboto,sans-serif;color:var(--qs-text)}
+.rx-ar b{text-align:right;font-variant-numeric:tabular-nums}
+.rx-sn{color:var(--qs-muted);font:400 12px Roboto,sans-serif}
+.rx-d h4{margin:14px 14px 8px;font:600 12px Roboto,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--qs-muted)}
+.rx-pc{list-style:none;padding:0;display:grid;gap:5px;grid-template-columns:1fr 1fr}
+.rx-pc li{display:flex;gap:8px;align-items:baseline;font:400 13px/1.3 Roboto,sans-serif;color:var(--qs-text)}
+.rx-pc b{flex:none;min-width:34px;color:#facc15;font:600 13px Fredoka,sans-serif}
+.rx-ch{display:flex;flex-wrap:wrap;gap:6px}
+.rx-c{display:inline-block;padding:4px 10px;border-radius:999px;border:1px solid var(--qs-border);background:var(--qs-surface,transparent);font:500 12.5px Roboto,sans-serif;color:var(--qs-text)}
+.rx-c b{color:#facc15;font-weight:600}
+.rx-src{margin:22px 0 8px;color:var(--qs-muted);font:400 12px/1.55 Roboto,sans-serif}
+.rx-src a{color:#93c5fd}
+@media (max-width:768px){.rx-qr{grid-template-columns:minmax(96px,150px) 1fr 22px;gap:8px;font-size:13px}.rx-ar{grid-template-columns:1fr 56px 24px}.rx-pc{grid-template-columns:1fr}.rx-kpi div{padding:10px 6px;font-size:11.5px}}
+/* Discursivas anteriores */
+#hmDiscPan{max-width:560px}
+.dp-tx{margin:2px 0 18px;color:var(--qs-text);font:400 16px/1.5 Roboto,sans-serif}
+.dp-sel .rv-lb{display:block;margin-bottom:8px;color:var(--qs-muted);font:600 12px Roboto,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.dp-ok{margin-top:18px;width:100%;height:50px;border:0;border-radius:14px;background:#facc15;color:#0b1020;font:700 16px Roboto,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 4px 0 #a16207;cursor:pointer}
+.dp-ok:active:not(:disabled){transform:translateY(3px);box-shadow:none}
+.dp-ok:disabled{background:var(--qs-hover);color:var(--qs-muted);box-shadow:none;cursor:not-allowed}
+.dp-pc{grid-template-columns:1fr!important;gap:8px!important;margin:0!important}
+.dp-pc li{align-items:center;padding:11px 12px;border:1px solid var(--qs-border);border-radius:10px;background:var(--qs-header);font-size:14px}
+.dp-pc li span{flex:1}
+.dp-pc li em{font:500 11.5px Roboto,sans-serif;font-style:normal;color:var(--qs-muted)}
+#dpRes{margin-top:22px}
 </style>
 </head>
 <body class="dark">
@@ -1895,7 +1948,7 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
       <div id="d2"><div class="d-sec"><span class="d-pill b">2ª fase</span><h2>Prático-profissional</h2><span class="d-ln"></span></div>
         <div class="d-grid g2">
           <button type="button" class="d-card" style="--c:#a78bfa" data-d="esqueletos"><svg class="d-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><div class="d-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg></div><h3>Esqueletos de peças</h3><p>Modelos estruturados, tópico por tópico, das peças mais cobradas.</p><div class="d-meta"><span>por área</span><span>passo a passo</span></div></button>
-          <button type="button" class="d-card" style="--c:#ec4899" data-d="discursivas"><svg class="d-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><div class="d-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Discursivas anteriores</h3><p>As questões já cobradas, com espelho de correção para você se comparar.</p><div class="d-meta"><span>por exame</span><span>com espelho</span></div></button>
+          <button type="button" class="d-card" style="--c:#ec4899" data-d="subjetivas"><svg class="d-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><div class="d-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Discursivas anteriores</h3><p>As questões já cobradas, com espelho de correção para você se comparar.</p><div class="d-meta"><span>por exame</span><span>com espelho</span></div></button>
         </div></div>
       <div id="dPerf"><div class="d-sec"><h2>Meu desempenho</h2><span class="d-ln"></span></div>
         <div class="d-box"><div class="d-mini d-perf"><div><b id="pfQtd">0</b>questões resolvidas</div><div class="ok"><b id="pfOk">0</b>questões certas</div><div class="err"><b id="pfErr">0</b>questões erradas</div><div><b id="pfAprov">—</b>aproveitamento</div></div></div></div>
@@ -1903,6 +1956,26 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
      <div id="hmArea" hidden>
       <button type="button" class="fp-back" id="hmBack">‹ Voltar ao painel</button>
       <div id="hmRv"><div class="d-sec"><h2>Resolver agora</h2><span class="d-ln"></span></div><div id="hmRvBox"></div></div>
+      <div id="hmRaioX" hidden>
+      <div class="d-sec"><h2>Raio-X do Exame</h2><span class="d-ln"></span></div>
+      <p class="rx-lead">O que mais caiu nos Exames de Ordem 38 a 47: quantas questões cada disciplina tem, os assuntos mais cobrados, as peças e os temas da 2ª fase.</p>
+      <div class="rx-tabs" role="tablist" aria-label="Fase do Exame"><button type="button" role="tab" class="rx-tab rx-on" data-f="1" aria-selected="true">1ª fase</button><button type="button" role="tab" class="rx-tab" data-f="2" aria-selected="false" tabindex="-1">2ª fase</button></div>
+      <div id="rxF1" role="tabpanel"></div>
+      <div id="rxF2" role="tabpanel" hidden></div>
+      <p class="rx-src" id="rxSrc"></p>
+      </div>
+      <div id="hmDiscPan" hidden>
+      <div class="d-sec"><h2>Discursivas anteriores</h2><span class="d-ln"></span></div>
+      <p class="dp-tx">Selecione a disciplina desejada para visualizar as peças prático-profissionais dos exames anteriores com gabarito</p>
+      <div class="dp-sel"><span class="rv-lb" id="dpLb">Disciplina</span><div id="dpMat" data-lab="Disciplina"></div></div>
+      <button type="button" class="dp-ok" id="dpOk" disabled>Ver peças</button>
+      <div id="dpRes" hidden></div>
+      </div>
+      <div id="hmSimPan" hidden>
+      <div class="d-sec"><h2>Simulados</h2><span class="d-ln"></span></div>
+      <button type="button" class="sim-mes" id="btnSimMes">SIMULADO INÉDITO</button>
+      <button type="button" class="new-filter" id="btnNovoSimulado"><span class="plus"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></span>CRIAR SIMULADO</button>
+      </div>
       <div class="hm-tabs" role="tablist" aria-label="Meus estudos">
         <button type="button" role="tab" class="hm-tab hm-on" id="hmTabNb" data-t="cadernos" aria-selected="true" aria-controls="hmPanNb">Disciplinas <span class="hm-n" id="hmCntNb">0</span></button>
         <button type="button" role="tab" class="hm-tab" id="hmTabPv" data-t="provas" aria-selected="false" aria-controls="hmPanPv" tabindex="-1">Provas <span class="hm-n" id="hmCntPv">0</span></button>
@@ -1913,10 +1986,9 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
       <p class="empty-filters" id="emptyFilters">Você ainda não tem cadernos cadastrados.</p>
       </div>
       <div id="hmPanPv" role="tabpanel" aria-labelledby="hmTabPv" hidden>
-      <button type="button" class="sim-mes" id="btnSimMes">SIMULADO DE DEZEMBRO</button>
-      <button type="button" class="new-filter" id="btnNovoSimulado"><span class="plus"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></span>CRIAR SIMULADO</button>
       <div class="item-list" id="pvList"></div>
       <button type="button" class="new-filter hm-more" id="pvMore" hidden></button>
+      <p class="empty-filters" id="emptyPv" hidden>Ainda não há provas cadastradas.</p>
       </div>
      </div>
      </div>
@@ -2397,6 +2469,7 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
     document.getElementById('hmCntNb').textContent = notebooks.length;
     paintList('pv', document.getElementById('pvList'), document.getElementById('pvMore'), provas, 'Provas', pv => makeCard(pv, () => openNotebook(pv.id), () => {}, 'Caderno'));
     document.getElementById('hmCntPv').textContent = provas.length;
+    document.getElementById('emptyPv').hidden = provas.length > 0;
   }
   (function hmWire() {
     const T = { nb: ['hmTabNb', 'hmPanNb'], pv: ['hmTabPv', 'hmPanPv'] };
@@ -2408,9 +2481,10 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
     document.getElementById('hmTabPv').addEventListener('click', () => sel('pv'));
     document.querySelector('.hm-tabs').addEventListener('keydown', e => {
       if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      if (banco === 'sub') return;
       const k = e.key === 'ArrowRight' ? 'pv' : 'nb'; sel(k); document.getElementById(T[k][0]).focus();
     });
-    document.getElementById('btnSimMes').addEventListener('click', () => toast('O simulado de dezembro estará disponível em breve.'));
+    document.getElementById('btnSimMes').addEventListener('click', () => toast('O simulado inédito estará disponível em breve.'));
     document.getElementById('btnNovoSimulado').addEventListener('click', () => toast('A criação de simulados estará disponível em breve.'));
     document.getElementById('nbMore').addEventListener('click', () => { more.nb = true; renderNotebooks(); });
     document.getElementById('pvMore').addEventListener('click', () => { more.pv = true; renderNotebooks(); });
@@ -2611,14 +2685,13 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
     const nome = getUser().nome;
     const fotoH = window.jqFoto ? window.jqFoto.html() : '';
     top.innerHTML = '<button type="button" class="pn-av' + (fotoH ? ' has' : '') + '" id="pnAv" aria-label="' + (fotoH ? 'Trocar foto de perfil' : 'Escolher foto de perfil') + '">' + (fotoH || '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>') + '<span class="pn-cam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span></button>' +
-      '<div style="flex:1;min-width:150px"><div class="pn-nm">' + mgEsc(nome) + '</div><div class="pn-chips"><span class="pn-chip gold">Nível ' + xpNivel() + ' · ' + fmtCompact(xp) + ' XP</span>' + (since.trim() ? '<span class="pn-chip">' + mgEsc(since.trim()) + '</span>' : '') + '</div></div>' +
+      '<div style="flex:1;min-width:150px"><div class="pn-nm">' + mgEsc(nome) + '</div><div class="pn-chips"><span class="pn-chip gold">' + fmtCompact(xp) + ' XP</span>' + (since.trim() ? '<span class="pn-chip">' + mgEsc(since.trim()) + '</span>' : '') + '</div></div>' +
       '<div class="pn-kp"><div><b>' + fmtCompact(streak) + '</b><small>Ofensiva</small></div><div><b>' + fmtCompact(Math.max(ofRec(), streak || 0)) + '</b><small>Recorde</small></div><div><b>' + pct(th, tn) + '%</b><small>Acertos</small></div></div>';
     document.getElementById('pnAv').addEventListener('click', () => { if (window.jqFoto) window.jqFoto.abrir(pnRender); });
     // calendário dos últimos 30 dias (colunas = semanas, linhas = seg a dom)
-    const wd0 = (ofDate(dias30[0]).getDay() + 6) % 7;
     const corDia = n => n > 0 ? 'background:rgba(250,204,21,' + (0.18 + 0.82 * Math.min(n, 30) / 30).toFixed(2) + ')' : '';   // amarelo fraco com 1 questão; forte só na meta (30) ou mais
     const tip = (d, n) => d.slice(8) + '/' + d.slice(5, 7) + ' · ' + n + (n === 1 ? ' questão' : ' questões');
-    let celM = '<i class="v"></i>'.repeat(wd0), celD = '';
+    let celM = '', celD = '';
     dias30.forEach(d => { const n = get(d).n + (get(d).s || 0), hj = d === hoje ? ' hj' : '';
       celM += '<i class="' + hj.trim() + '" style="' + corDia(n) + '" title="' + tip(d, n) + '"></i>';
       celD += '<div class="pn-dc"><i class="' + hj.trim() + '" style="' + corDia(n) + '" title="' + tip(d, n) + '"></i><span>' + d.slice(8) + '</span></div>'; });
@@ -2634,7 +2707,7 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
     ger.innerHTML =
       '<div class="pn-card"><h3>' + ic('#facc15', '<rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/>') + 'Seu histórico de estudos<span class="pn-mu" style="margin-left:auto;font:500 12.5px Roboto,sans-serif">últimos 30 dias</span></h3>' +
       '<div class="pn-cD">' + celD + '</div>' +
-      '<div class="pn-cM"><div style="display:flex;gap:8px;justify-content:center"><div class="pn-dw"><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span><span>D</span></div><div class="pn-grid">' + celM + '</div></div></div>' +
+      '<div class="pn-cM"><div class="pn-grid">' + celM + '</div></div>' +
       '<div class="pn-leg">menos <i></i><i class="a1"></i><i class="a2"></i><i class="a3"></i><i class="a4"></i> mais<span style="margin-left:auto">meta: 30 questões por dia</span></div>' +
       '<div class="pn-sm"><div><span>Dias estudados</span><b>' + est + ' de 30</b></div><div><span>Questões resolvidas</span><b>' + fmtCompact(q30) + '</b></div><div><span>Acertos no período</span><b>' + pct(h30, a30) + '%</b></div><div><span>Melhor dia</span><b>' + melhor + (melhor === 1 ? ' questão' : ' questões') + '</b></div></div></div>' +
       '<div class="pn-g2"><div class="pn-card"><h3>' + ic('#34d399', '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>') + 'Evolução dos acertos</h3>' + (q30 ? '' : '<p class="pn-vz" style="margin-bottom:10px">Seus acertos aparecem aqui conforme você resolve questões.</p>') + '<div class="pn-ev">' + ev + '</div><div class="pn-evl">' + evl + '</div></div>' +
@@ -3599,9 +3672,29 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
   function setBanco(b) {
     if (b === banco) return;
     BANCOS[banco] = { notebooks, provas, rvCache };
-    if (!BANCOS[b]) { const nbs = jqSeed(); BANCOS[b] = { notebooks: nbs, provas: mkProvas(nbs, ' · 2ª fase'), rvCache: {} }; }
+    if (!BANCOS[b]) {
+      // 2ª fase (questões discursivas): só as 7 disciplinas abaixo e sem a aba Provas
+      const SUB_DISC = ['Constitucional', 'Civil', 'Processual Civil', 'Penal', 'Processual Penal', 'Administrativo', 'Tributário', 'Trabalho', 'Processo do Trabalho'];
+      const todos = jqSeed(), nbs = SUB_DISC.map(t => todos.find(n => n.nome === t)).filter(Boolean);
+      // nas subjetivas a chama animada dá lugar a ícones coerentes com cada disciplina
+      const chip = (svg, c) => '<i class="nb-chip" style="--c:' + (c || '#fb923c') + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + svg + '</svg></i>';
+      const ICS = {
+        'Constitucional': chip('<path d="M3 10l9-6 9 6H3z"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18M4 18h16"/>'),   // templo/colunas: Estado e Constituição
+        'Civil': chip('<path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h4"/><path d="M3 15l3-3 2 2-3 3H3z"/>'),   // contrato com caneta
+        'Processual Civil': chip('<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/>'),   // balança: litígio entre partes
+        'Penal': chip('<path d="M14 4l6 6-3 3-6-6z"/><path d="M9 9l-6 6 3 3 6-6"/><path d="M4 21h8"/>'),   // martelo
+        'Processual Penal': chip('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5l2 2 3-3.5"/>')   // lupa: investigação e prova
+      };
+      const COR = { 'Constitucional': '#22c55e', 'Administrativo': '#22c55e', 'Civil': '#60a5fa', 'Processual Civil': '#60a5fa', 'Penal': '#ef4444', 'Processual Penal': '#ef4444' };   // verde: Estado; azul: cível; vermelho: penal
+      nbs.forEach(n => {
+        if (ICS[n.nome]) { n.icoHtml = ICS[n.nome]; n.ico = ''; }
+        const c = COR[n.nome]; if (c) { n.cor = c; n.destaque = false; n.icoHtml = n.icoHtml.replace(/--c:#[0-9a-f]{6}/i, '--c:' + c); }
+      });
+      BANCOS[b] = { notebooks: nbs, provas: [], rvCache: {} };
+    }
     ({ notebooks, provas, rvCache } = BANCOS[b]); banco = b;
     more.nb = false; more.pv = false;
+    document.body.classList.toggle('banco-sub', b === 'sub'); document.getElementById('hmTabPv').hidden = b === 'sub';
     msFecha(false);
     Object.values(RVM).forEach(m => { m.M.values = []; m.A.values = []; m.P.values = []; });
     renderNotebooks();
@@ -3757,11 +3850,101 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
     }
     box.scrollTop = 0;
   }
+
+  /* ===== Raio-X do Exame (exames 38 a 47): dados de levantamento em fontes públicas; ver rodapé da página ===== */
+  const RX_Q = [['Ética Profissional',8],['Direito Constitucional',6],['Direito Civil',6],['Direito Processual Civil',6],['Direito Penal',6],['Direito Processual Penal',6],['Direito Administrativo',5],['Direito do Trabalho',5],['Direito Processual do Trabalho',5],['Direito Tributário',5],['Direito Empresarial',4],['Direitos Humanos',2],['Direito do Consumidor',2],['ECA',2],['Direito Ambiental',2],['Direito Internacional',2],['Filosofia do Direito',2],['Direito Eleitoral',2],['Direito Financeiro',2],['Direito Previdenciário',2]];
+  const RX_A = {   // assuntos mais cobrados na 1ª fase: nº de questões nos exames 35 a 45 (Trilhante)
+    'Ética Profissional':[['Direitos do advogado',12],['Sociedade de advogados',10],['Publicidade',0],['Honorários',0]],
+    'Direito Constitucional':[['Organização do Estado e competências',18],['Controle de constitucionalidade',17],['Processo legislativo',14],['Direitos e garantias fundamentais',11]],
+    'Direito Civil':[['Parte geral',12],['Família',12],['Direito das coisas',11],['Sucessões',11],['Obrigações',10],['Contratos',8],['Responsabilidade civil',8]],
+    'Direito Processual Civil':[['Recursos',16],['Procedimento comum',14],['Execução e cumprimento de sentença',12],['Tutelas provisórias',10]],
+    'Direito Penal':[['Crimes contra o patrimônio',14],['Teoria do crime',12]],
+    'Direito Processual Penal':[['Recursos',16],['Prisões e medidas cautelares',14],['Procedimentos comum e do júri',12],['Ação penal e inquérito policial',10]],
+    'Direito Administrativo':[['Agentes públicos',14],['Licitações e contratos administrativos',12],['Improbidade e Lei Anticorrupção',11]],
+    'Direito do Trabalho':[['Extinção do contrato de trabalho',12],['Remuneração e salário',11],['Jornada de trabalho',10],['Contrato de trabalho',10]],
+    'Direito Processual do Trabalho':[['Recursos trabalhistas',15],['Execução trabalhista',11],['Competência da Justiça do Trabalho',10]],
+    'Direito Tributário':[['Impostos em espécie',18],['Crédito tributário',13],['Limitações ao poder de tributar',12]],
+    'Direito Empresarial':[['Direito societário',18],['Falência e recuperação judicial',12],['Títulos de crédito',10],['Teoria geral e estabelecimento',8]],
+    'Direitos Humanos':[['Sistema Interamericano de proteção',7],['Povos indígenas e comunidades tradicionais',5],['Refugiados e migrantes',3]],
+    'Direito do Consumidor':[['Responsabilidade por fato e vício',9],['Proteção contratual',5],['Práticas comerciais',4]],
+    'ECA':[['Adoção e convivência familiar',6],['Ato infracional e medidas socioeducativas',5],['Conselho Tutelar',4]],
+    'Direito Ambiental':[['Licenciamento ambiental e estudos de impacto',8],['Responsabilidade por danos ambientais',6]],
+    'Direito Internacional':[['Lei de Migração',8],['LINDB',6],['Competência e jurisdição internacional',5]],
+    'Filosofia do Direito':[['Positivismo jurídico',5]],
+    'Direito Eleitoral':[['Registro de candidatura e elegibilidade',5],['Propaganda eleitoral e direito de resposta',4]],
+    'Direito Financeiro':[['Leis orçamentárias',8],['Lei de Responsabilidade Fiscal',3],['Precatórios e RPV',2]],
+    'Direito Previdenciário':[['Benefícios em espécie',6],['Segurados e dependentes (RGPS)',5]]
+  };
+  const RX_P = {   // peça prático-profissional por exame (38 a 47)
+    'Direito Civil':['Petição inicial · indenização','Contrarrazões','Petição inicial · divórcio consensual','Petição inicial · reintegração de posse','Apelação','Contestação · ação de despejo','Agravo de instrumento','Petição inicial · interdição','Embargos de terceiro','Petição inicial · indenizatória'],
+    'Direito Penal':['Agravo em execução','Apelação','Apelação','Apelação','Resposta à acusação','Contrarrazões de apelação','Apelação','Memoriais','Resposta à acusação','Contrarrazões de apelação'],
+    'Direito do Trabalho':['Agravo de petição','Embargos de terceiro','Reclamação trabalhista','Agravo de petição','Contestação','Exceção de pré-executividade','Contestação','Recurso ordinário adesivo','Reclamação trabalhista','Recurso ordinário'],
+    'Direito Constitucional':['Mandado de injunção coletivo','Mandado de segurança coletivo','ADI','ADC','Reclamação','ADI','Ação popular','Mandado de segurança','ADPF','Ação popular'],
+    'Direito Administrativo':['Ação de indenização · desapropriação indireta','Apelação · improbidade','Agravo de instrumento','Mandado de segurança','Apelação · ação indenizatória','Ação popular','Mandado de segurança','Contestação','Agravo de instrumento','Apelação'],
+    'Direito Empresarial':['Execução de título','Dissolução judicial de sociedade','Embargos à execução','Ação de cobrança','Recuperação judicial','Apelação','Apelação','Requerimento de falência','Apelação','Dissolução parcial de sociedade'],
+    'Direito Tributário':['Agravo de instrumento','Ação anulatória','Mandado de segurança coletivo preventivo','Apelação','Ação anulatória','Apelação','Exceção de pré-executividade','Mandado de segurança','Ação anulatória','Embargos à execução fiscal']
+  };
+  const RX_D = {   // temas recorrentes das questões discursivas (histórico das fontes; ver rodapé)
+    'Direito Civil':['Responsabilidade civil (inclusive CDC)','Prescrição','Citação','Tutela provisória','Usucapião','Alimentos e presunção de paternidade'],
+    'Direito Penal':['Nulidades e provas ilícitas','Prescrição','Excludentes de ilicitude','Absolvição sumária','Execução penal e progressão de regime','Tráfico e crimes hediondos'],
+    'Direito do Trabalho':['Contrato de trabalho e dispensa','Justa causa e falta grave','Estabilidade','Verbas rescisórias','Ônus da prova','Reforma Trabalhista'],
+    'Direito Constitucional':['Competência para legislar','Organização dos Poderes','Direitos fundamentais','Ação popular','Medida provisória','Direitos políticos'],
+    'Direito Administrativo':['Licitações','Processo administrativo disciplinar','Concurso público e estágio probatório','Desapropriação','Improbidade','Contratos'],
+    'Direito Empresarial':['Títulos de crédito','Formas societárias','Falência','Alienação fiduciária','Ação monitória'],
+    'Direito Tributário':['Parte geral do CTN','Impostos (ICMS, IPTU, ITBI)','Imunidade e isenção','Substituição tributária','Execução fiscal']
+  };
+  let rxFeito = false;
+  function rxRender() {
+    const nb = n => n.replace(/^Direito (?:(?:do|de|dos) )?(?!da )/, '');
+    if (!rxFeito) {
+      rxFeito = true; const mx = Math.max(...RX_Q.map(x => x[1]));
+      $d('rxF1').innerHTML =
+        '<div class="rx-kpi"><div><b>80</b>questões</div><div><b>20</b>disciplinas</div><div><b>8</b>Ética: maior peso</div></div>' +
+        '<h3 class="rx-h">Questões por disciplina</h3><p class="rx-nt">Referência do padrão recente da FGV: o edital garante as 80 questões, mas não fixa a quantidade de cada disciplina.</p>' +
+        '<div class="rx-q">' + RX_Q.map(([d, n]) => '<div class="rx-qr"><span>' + nb(d) + '</span><i><u style="width:' + Math.round(n / mx * 100) + '%"></u></i><b>' + n + '</b></div>').join('') + '</div>' +
+        '<h3 class="rx-h">Assuntos mais cobrados</h3><p class="rx-nt">Quantidade de questões por assunto nos exames 35 a 45. Toque na disciplina para ver.</p>' +
+        '<div class="rx-ds">' + RX_Q.map(([d, n]) => { const L = RX_A[d] || [], m = Math.max(1, ...L.map(x => x[1])); return '<details class="rx-d"><summary><span>' + d + '</span><em>' + n + ' questões</em></summary>' + L.map(([a, c]) => '<div class="rx-ar"><span>' + a + '</span>' + (c ? '<i><u style="width:' + Math.round(c / m * 100) + '%"></u></i><b>' + c + '</b>' : '<b class="rx-sn">citado</b>') + '</div>').join('') + '</details>'; }).join('') + '</div>';
+      const ex = Array.from({ length: 10 }, (_, i) => 47 - i);
+      $d('rxF2').innerHTML =
+        '<div class="rx-kpi"><div><b>1 + 4</b>peça e questões discursivas</div><div><b>7</b>áreas à escolha</div><div><b>6,0</b>nota mínima de 10</div></div>' +
+        '<p class="rx-nt">Na 2ª fase você escolhe uma das sete áreas e faz uma peça prático-profissional (5,0 pontos) e quatro questões discursivas (5,0 pontos no total). Abaixo, a peça cobrada em cada exame, de 47 a 38.</p>' +
+        '<div class="rx-ds">' + Object.keys(RX_P).map(d => {
+          const P = RX_P[d], c = {}; P.forEach(x => { const k = x.split(' · ')[0]; c[k] = (c[k] || 0) + 1; });
+          const rec = Object.entries(c).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]);
+          return '<details class="rx-d"><summary><span>' + d + '</span><em>' + (rec[0] ? rec[0][0] + ' ×' + rec[0][1] : '') + '</em></summary>' +
+            '<h4>Peça de cada exame</h4><ol class="rx-pc">' + ex.map(e => '<li><b>' + e + 'º</b><span>' + P[e - 38] + '</span></li>').join('') + '</ol>' +
+            '<h4>Recorrências</h4><div class="rx-ch">' + (rec.length ? rec.map(([k, n]) => '<span class="rx-c">' + k + ' <b>×' + n + '</b></span>').join('') : '<span class="rx-sn">Sem peça repetida no período.</span>') + '</div>' +
+            '<h4>Temas das questões discursivas</h4><div class="rx-ch">' + RX_D[d].map(t => '<span class="rx-c">' + t + '</span>').join('') + '</div></details>';
+        }).join('') + '</div>';
+      $d('rxSrc').innerHTML = 'Levantamento em fontes públicas, feito em dezembro de 2026. Não é gabarito oficial e não prevê a próxima prova. <b>Peças:</b> exames 38 a 47, conforme <a href="https://ceisc.com.br/blog/post/ultimas-pecas-oab" target="_blank" rel="noopener">Ceisc (38 a 44)</a>, <a href="https://ceisc.com.br/blog/post/confira-as-pecas-cobradas-na-prova-pratico-profissional-oab-45" target="_blank" rel="noopener">Ceisc (45)</a>, <a href="https://ceisc.com.br/blog/post/pecas-cobradas-na-prova-pratico-profissional-oab-46" target="_blank" rel="noopener">Ceisc (46, lista divulgada logo após a prova)</a> e <a href="https://oab.estrategia.com/portal/oab-47-padrao-respostas-2-fase-divulgado/" target="_blank" rel="noopener">Estratégia (47)</a>. <b>Assuntos da 1ª fase:</b> <a href="https://trilhante.com.br/novidade/incidencia-de-assuntos-na-1a-fase-da-oab-ultimas-provas" target="_blank" rel="noopener">Trilhante (exames 35 a 45; não inclui 46 e 47)</a>. <b>Questões por disciplina:</b> <a href="https://oab.estrategia.com/portal/domine-as-disciplinas-de-maior-peso-da-oab-45/" target="_blank" rel="noopener">Estratégia</a>. <b>Temas das discursivas:</b> <a href="https://oab.estrategia.com/portal/2-fase-oab-como-estudar-por-area/" target="_blank" rel="noopener">Estratégia</a> e <a href="https://oab.estrategia.com/portal/o-que-cai-na-segunda-fase-oab" target="_blank" rel="noopener">Estratégia (exames XXVIII a XXX)</a>, histórico mais antigo que o período pedido; a lista por exame de 38 a 47 ainda precisa ser conferida nos cadernos da FGV.';
+      document.querySelectorAll('#hmRaioX .rx-tab').forEach(b => b.addEventListener('click', () => {
+        document.querySelectorAll('#hmRaioX .rx-tab').forEach(x => { const on = x === b; x.classList.toggle('rx-on', on); x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; });
+        $d('rxF1').hidden = b.dataset.f !== '1'; $d('rxF2').hidden = b.dataset.f !== '2';
+      }));
+    }
+  }
+
+  /* ===== Discursivas anteriores: escolha da disciplina e lista das peças dos exames 38 a 47 ===== */
+  let dpMs = null;
+  function dpInit() {
+    const ok = $d('dpOk'), res = $d('dpRes');
+    if (!dpMs) {
+      dpMs = makeMulti($d('dpMat'), { unica: true, todas: 'Selecione a disciplina', opcoes: () => Object.keys(RX_P), onChange: v => { ok.disabled = !v.length; res.hidden = true; } });
+      ok.addEventListener('click', () => {
+        const d = dpMs.values[0]; if (!d) return; msFecha(false);
+        res.innerHTML = '<h3 class="rx-h">' + d + ': peças dos exames 47 a 38</h3><ol class="rx-pc dp-pc">' + RX_P[d].map((x, i) => [38 + i, x]).reverse().map(([e, x]) => '<li><b>' + e + 'º</b><span>' + x + '</span><em>gabarito em breve</em></li>').join('') + '</ol>';
+        res.hidden = false;
+      });
+    }
+  }
   function dashShow(mode) {
     $d('dash').hidden = mode !== 'dash'; $d('hmArea').hidden = mode === 'dash';
     if (mode === 'dash') return;
-    $d('hmRv').hidden = mode !== 'resolver';
-    $d(mode === 'resolver' ? 'hmTabNb' : 'hmTabPv').click();
+    const sim = mode === 'simulados' || mode === 'raiox' || mode === 'discursivas';   // páginas próprias (sem as abas Disciplinas/Provas)
+    $d('hmRv').hidden = mode !== 'resolver'; $d('hmSimPan').hidden = mode !== 'simulados'; $d('hmRaioX').hidden = mode !== 'raiox'; $d('hmDiscPan').hidden = mode !== 'discursivas'; document.querySelector('#hmArea .hm-tabs').hidden = sim;
+    if (mode === 'raiox') rxRender();
+    if (mode === 'discursivas') dpInit();
+    if (sim) { $d('hmPanNb').hidden = true; $d('hmPanPv').hidden = true; } else $d(mode === 'resolver' ? 'hmTabNb' : 'hmTabPv').click();
     window.scrollTo(0, 0); const c = document.getElementById('content'); if (c) c.scrollTop = 0;
   }
   function perfCalc() {
@@ -3822,8 +4005,9 @@ setTimeout(function(){s.remove();document.documentElement.style.overflow=''},600
     const SOON = { raiox: 'O Raio-X do Exame', esqueletos: 'Os esqueletos de peças', discursivas: 'As questões discursivas' };
     $d('dash').addEventListener('click', e => {
       const c = e.target.closest('.d-card'); if (!c) return; const a = c.dataset.d;
-      if (a === 'resolver' || a === 'provas' || a === 'simulados') setBanco('obj');
-      if (a === 'resolver') dashShow('resolver'); else if (a === 'provas' || a === 'simulados') dashShow('provas');
+      if (a === 'resolver' || a === 'provas' || a === 'simulados' || a === 'raiox' || a === 'esqueletos') setBanco('obj');
+      if (a === 'resolver') dashShow('resolver'); else if (a === 'provas') dashShow('provas'); else if (a === 'simulados') dashShow('simulados'); else if (a === 'raiox') dashShow('raiox'); else if (a === 'esqueletos') dashShow('discursivas');   // "Esqueletos de peças" abre a escolha de disciplina com as peças dos exames anteriores
+      else if (a === 'subjetivas') { const sb = menuBtns.find(x => x.textContent.trim() === 'QUESTÕES SUBJETIVAS'); if (sb) sb.click(); }   // "Discursivas anteriores" abre a mesma página do menu "Questões Subjetivas"
       else toast(SOON[a] + ' estará disponível em breve.');
     });
     $d('dash').addEventListener('click', e => { const g = e.target.closest('[data-go]'); if (g) openPage(g.dataset.go); });
@@ -4316,8 +4500,14 @@ logo.addEventListener('mouseleave',function(){clearInterval(tm);tm=null});
     t.textContent='Algo deu errado. Se a tela não responder, recarregue a página.';
     document.body.appendChild(t);setTimeout(function(){t.remove();},5000);
   }
-  addEventListener('error',function(e){if(e&&e.target&&e.target!==window)return;falha();});
-  addEventListener('unhandledrejection',falha);
+  var reais=0,t0=0;
+       function conta(){var n=Date.now();if(n-t0>60000){reais=0;t0=n;}reais++;if(reais>=2)falha();}
+       addEventListener('error',function(e){
+         if(!e||(e.target&&e.target!==window))return;
+         if(!(e.error instanceof Error))return; /* ignora avisos do navegador (ex.: ResizeObserver) */
+         conta();
+       });
+       addEventListener('unhandledrejection',function(e){if(e&&e.reason instanceof Error)conta();});
 })();
 </script>
 
